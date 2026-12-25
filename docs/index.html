@@ -869,10 +869,289 @@
 
     .hidden { display: none !important; }
 
+    /* =========================================================
+       考前複習專區（教學公式 + 原始考卷文法題）
+       ========================================================= */
+    .study-banner {
+      background: linear-gradient(135deg, #fffbeb 0%, #eef2ff 55%, #ecfdf5 100%);
+      border: 2px solid #c7d2fe;
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow);
+    }
+
+    .study-banner h2 {
+      margin: 0 0 4px;
+      font-size: 1.12rem;
+      font-weight: 900;
+      color: #312e81;
+    }
+
+    .study-banner p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #475569;
+    }
+
+    .subtab-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 12px;
+    }
+
+    .subtab-btn {
+      border: 2px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 10px 18px;
+      border-radius: 14px;
+      font-size: 0.98rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: all 0.15s ease;
+    }
+
+    .subtab-btn:hover {
+      border-color: var(--grammar);
+      background: var(--grammar-bg);
+    }
+
+    .subtab-btn.active {
+      background: linear-gradient(135deg, #4f46e5, #6366f1);
+      color: #fff;
+      border-color: #4f46e5;
+      box-shadow: 0 4px 12px rgba(79, 70, 229, 0.22);
+    }
+
+    /* 教學公式卡片 */
+    .formula-card {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.04);
+    }
+
+    .formula-card.trap-card {
+      border: 2px solid #fca5a5;
+      background: linear-gradient(180deg, #fff5f5 0%, #ffffff 36%);
+    }
+
+    .formula-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .formula-title {
+      margin: 4px 0 0;
+      font-size: 1.18rem;
+      font-weight: 900;
+      color: #0f172a;
+    }
+
+    .chant-box {
+      background: linear-gradient(135deg, #fef3c7, #ffedd5);
+      border-left: 5px solid #f59e0b;
+      border-radius: 12px;
+      padding: 10px 14px;
+      margin-bottom: 12px;
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: #92400e;
+    }
+
+    .formula-equation {
+      background: #eef2ff;
+      border: 1.5px dashed #818cf8;
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 12px;
+      font-size: 1rem;
+      font-weight: 800;
+      color: #312e81;
+      line-height: 1.85;
+    }
+
+    .formula-equation code {
+      background: #fff;
+      color: #4338ca;
+      padding: 2px 8px;
+      border-radius: 8px;
+      border: 1px solid #c7d2fe;
+      font-family: inherit;
+      font-weight: 900;
+    }
+
+    .formula-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 12px;
+      font-size: 0.9rem;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .formula-table th, .formula-table td {
+      padding: 8px 11px;
+      border: 1px solid var(--border);
+      text-align: left;
+    }
+
+    .formula-table th {
+      background: #f1f5f9;
+      color: #334155;
+      font-weight: 800;
+    }
+
+    .example-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .example-row {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .example-en {
+      font-size: 1rem;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .example-zh {
+      font-size: 0.86rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .trap-alert {
+      background: #fff1f2;
+      border: 1.5px solid #fecdd3;
+      border-radius: 12px;
+      padding: 11px 14px;
+      font-size: 0.92rem;
+      color: #881337;
+    }
+
+    .trap-alert strong { color: #be123c; }
+
+    /* 原卷文法題目卡片 */
+    .orig-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+    }
+
+    .orig-card {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: 15px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+      transition: border-color 0.15s ease;
+    }
+
+    .orig-card:hover {
+      border-color: #a5b4fc;
+    }
+
+    .orig-card.is-weak {
+      border-left: 6px solid #f59e0b;
+    }
+
+    .orig-q-en {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 8px 0 6px;
+      line-height: 1.55;
+    }
+
+    .orig-options-preview {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 8px 0 10px;
+    }
+
+    .orig-opt-chip {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      padding: 4px 10px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #334155;
+    }
+
+    .orig-answer-box {
+      margin-top: 10px;
+      background: #f0fdf4;
+      border: 1.5px solid #bbf7d0;
+      border-radius: 12px;
+      padding: 11px 14px;
+      font-size: 0.92rem;
+    }
+
+    .orig-answer-box .ans-line {
+      color: #166534;
+      font-weight: 900;
+      font-size: 0.98rem;
+      margin-bottom: 4px;
+    }
+
+    .orig-answer-box .formula-ref {
+      color: #4338ca;
+      font-weight: 800;
+      font-size: 0.85rem;
+      margin-bottom: 4px;
+    }
+
+    .tag-source {
+      background: #ede9fe;
+      color: #5b21b6;
+    }
+
     @media (max-width: 600px) {
       .q-prompt-en { font-size: 1.18rem; }
       .choices-list { grid-template-columns: 1fr; }
       .header-inner { justify-content: center; }
+      .formula-table { font-size: 0.82rem; }
     }
   </style>
 </head>
@@ -889,6 +1168,7 @@
       </div>
       <nav class="nav-tabs">
         <button class="nav-btn active" id="nav-home" onclick="switchView('home')">🏠 開始測驗</button>
+        <button class="nav-btn" id="nav-study" onclick="switchView('study')">📖 考前複習</button>
         <button class="nav-btn" id="nav-mistakes" onclick="switchView('mistakes')">
           📕 錯題本 <span class="badge-count hidden" id="mistake-badge">0</span>
         </button>
@@ -902,6 +1182,18 @@
     <section id="view-home">
       <!-- 個人學習統計摘要 -->
       <div class="stats-grid" id="home-stats"></div>
+
+      <!-- 考前複習快速入口橫幅 -->
+      <div class="study-banner">
+        <div>
+          <h2>📖 考前先複習！文法教學公式 ＋ 原卷文法題目</h2>
+          <p>還沒把握嗎？先看白話口訣、文法公式與週考防雷秘笈，再練原卷文法題或直接做變化模擬考！</p>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn btn-primary btn-sm" onclick="openStudyTab('formulas')">🧠 看教學公式</button>
+          <button class="btn btn-outline btn-sm" onclick="openStudyTab('original')">📄 練原卷文法題</button>
+        </div>
+      </div>
 
       <div class="card">
         <h2 class="section-title">🎯 選擇練習模式 (Select Practice Mode)</h2>
@@ -1097,6 +1389,56 @@
 
         <div class="stats-grid" id="history-stats"></div>
         <div style="overflow-x:auto;" id="history-table-wrap"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. 考前複習畫面（教學公式 + 原始考卷文法題） ==================== -->
+    <section id="view-study" class="hidden">
+      <div class="card">
+        <h2 class="section-title">📖 考前文法總複習 (Pre-Exam Grammar Study)</h2>
+        <p class="sub-desc">先用「教學公式」記住口訣與避開地雷，再用「原始考卷文法題」把講義和週考原題練到 100% 熟練！</p>
+
+        <div class="subtab-bar">
+          <button class="subtab-btn active" id="subtab-formulas" onclick="switchStudySubtab('formulas')">🧠 文法教學公式與口訣</button>
+          <button class="subtab-btn" id="subtab-original" onclick="switchStudySubtab('original')">📄 原始考卷文法題目 (<span id="orig-total-count">0</span> 題)</button>
+        </div>
+
+        <!-- 子分頁 A：教學公式 -->
+        <div id="study-panel-formulas">
+          <div class="filter-bar" id="formula-unit-filters">
+            <button class="pill active" onclick="setFormulaFilter('all', this)">全部公式</button>
+            <button class="pill" onclick="setFormulaFilter('TRAP', this)">🔥 週考防雷 6 大公式</button>
+            <button class="pill" onclick="setFormulaFilter('OW3-U3', this)">OW3 U3 交通工具</button>
+            <button class="pill" onclick="setFormulaFilter('OW3-U4', this)">OW3 U4 五官感覺</button>
+            <button class="pill" onclick="setFormulaFilter('GF3-U9', this)">GF3 U9 比較級/最高級</button>
+            <button class="pill" onclick="setFormulaFilter('GF3-U11', this)">GF3 U11 was/were</button>
+            <button class="pill" onclick="setFormulaFilter('GF3-U12', this)">GF3 U12 had &amp; and/but</button>
+          </div>
+          <div id="formula-list"></div>
+        </div>
+
+        <!-- 子分頁 B：原始考卷文法題 -->
+        <div id="study-panel-original" class="hidden">
+          <div class="orig-toolbar">
+            <div class="opt-group">
+              <label class="opt-label" for="orig-unit-select">📚 篩選原卷範圍：</label>
+              <select id="orig-unit-select" onchange="renderOriginalQuestions()">
+                <option value="all">全部原始考卷文法題</option>
+                <option value="OW3-U3">OW3 Unit 3 講義 (Worksheets 2–5)</option>
+                <option value="OW3-U4">OW3 Unit 4 五官與過去式句型</option>
+                <option value="GF3-U9">GF3 Unit 9 比較級與最高級練習卷</option>
+                <option value="GF3-U11">GF3 Unit 11 過去式 was/were 練習卷</option>
+                <option value="GF3-U12">GF3 Unit 12 過去式 had &amp; and/but 練習卷</option>
+                <option value="WEEKLY">竹林小三雙語週考 (OW U3 + GF U9, 11)</option>
+              </select>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button class="btn btn-outline btn-sm" id="btn-toggle-orig-answers" onclick="toggleAllOriginalAnswers()">👁️ 全部顯示答案</button>
+              <button class="btn btn-success btn-sm" onclick="startOriginalGrammarQuiz()">🚀 用目前篩選原題開始測驗</button>
+            </div>
+          </div>
+          <div id="orig-question-list"></div>
+        </div>
       </div>
     </section>
   </main>
@@ -1910,6 +2252,1064 @@
     ];
 
     /* =========================================================================
+       考前複習核心資料 1：文法教學公式與學習方法 (GRAMMAR_FORMULAS)
+       - 專為國小三年級學生設計：白話口訣 + 視覺化公式 + 對照表 + 例句發音 + 防雷提醒
+       ========================================================================= */
+    const GRAMMAR_FORMULAS = [
+      {
+        id: "f-trap",
+        unit: "TRAP",
+        unitLabel: "🔥 週考必看防雷秘笈",
+        title: "考前必背！週考最容易扣分的 6 大防雷公式",
+        isTrap: true,
+        chant: "口訣：比較不加 the、最高 the 加 est；助動詞照妖鏡、時間放最後！",
+        formulas: [
+          "公式 1（比較級不加 the）：兩者比較用 <code>形容詞-er + than</code>，前面<strong>絕對不要加 the</strong>！（❌ the colder than → ✅ colder than）",
+          "公式 2（最高級要加 the）：看到 <code>in our class</code> / <code>in the world</code> / <code>of the year</code>，用 <code>the + 形容詞-est</code>，短母音字尾要重複（hot → <code>the hottest</code>）。",
+          "公式 3（助動詞照妖鏡）：<code>Do / Does / Don't / Doesn't / Did / Didn't</code> 後面的動詞一定要變回<strong>原形</strong>！（❌ Does Tom rides → ✅ Does Tom ride；❌ didn't had → ✅ didn't have）",
+          "公式 4（There is / are 問句）：問「有沒有…」用 <code>Is / Are / Was / Were there ...?</code>，<strong>不可用 Do / Does there</strong>！",
+          "公式 5（過去時間搭配）：「昨晚」固定說 <code>last night</code>（不是 this night）；「去年」說 <code>last year</code>。",
+          "公式 6（時間放句尾）：英文句子裡 <code>last week</code> / <code>last month</code> / <code>yesterday</code> / <code>every day</code> 要放在<strong>句子的最後面</strong>！"
+        ],
+        tableHeaders: ["常見扣分寫法 ❌", "正確黃金寫法 ✅", "記住這一句！"],
+        tableRows: [
+          ["Winter is the colder than fall.", "Winter is colder than fall.", "有 than 是比較級，不加 the"],
+          ["Does there a lot of parks?", "Are there a lot of parks?", "There 句型只能配 Be 動詞"],
+          ["Does Tom rides a bike?", "Does Tom ride a bike?", "Does 是照妖鏡，動詞回原形"],
+          ["We last month went to Canada.", "We went to Canada last month.", "時間片語放句尾！"],
+          ["He didn't had brown hair.", "He didn't have brown hair.", "didn't 後面配原形 have"],
+          ["July is the hotest month.", "July is the hottest month.", "hot 是 CVC，重複 t 變 hottest"]
+        ],
+        examples: [
+          { en: "Winter is colder than fall.", zh: "冬天比秋天冷。（比較級不加 the）" },
+          { en: "Does Tom ride a scooter to school?", zh: "湯姆騎滑板車上學嗎？（Does 後接原形 ride）" },
+          { en: "We went to Canada last month.", zh: "我們上個月去了加拿大。（時間放句尾）" }
+        ],
+        trap: "考前檢查三步驟：① 看到 than 檢查有沒有多寫 the；② 看到 does / didn't 檢查後面動詞有沒有變回原形；③ 句子重組時先把時間放最後！"
+      },
+      {
+        id: "f-u3-1",
+        unit: "OW3-U3",
+        unitLabel: "OW3 Unit 3",
+        title: "公式一：交通工具動詞搭配 ＋ 簡答 (do/does, too & don't/doesn't)",
+        chant: "口訣：跨坐騎乘用 ride，大眾交通用 take，方向盤開車用 drive，雙腳走路用 walk！",
+        formulas: [
+          "問交通方式：<code>How + do / does + 主詞 + go / get to + 地點?</code>",
+          "肯定「我也是」：<code>主詞 + do / does, too.</code>（I / You / We / They 配 <code>do</code>；He / She / 單數人名 配 <code>does</code>）",
+          "否定「我不是」：<code>主詞 + don't / doesn't.</code> + 接著說真正的交通方式"
+        ],
+        tableHeaders: ["動詞", "中文意思", "搭配的交通工具", "三單變化 (He/She)"],
+        tableRows: [
+          ["ride", "騎", "bike, scooter, skateboard, motorcycle", "rides"],
+          ["take", "搭、乘", "bus, school bus, subway, train, MRT, ferry", "takes"],
+          ["drive", "開（車）", "car, truck", "drives"],
+          ["walk", "走路", "walk to school / work（不加交通工具）", "walks"]
+        ],
+        examples: [
+          { en: "A: I ride my scooter to school. B: I do, too.", zh: "A：我騎滑板車上學。 B：我也是。" },
+          { en: "A: My brother rides his bike to school. B: My brother does, too.", zh: "A：我哥哥騎腳踏車上學。 B：我哥哥也是。" },
+          { en: "A: My sister rides her skateboard to school. B: My sister doesn't. She walks.", zh: "A：我姊姊滑滑板上學。 B：我姊姊沒有，她用走的。" }
+        ],
+        trap: "⚠️ 注意兩大陷阱：① 不可說 take my bike / take my skateboard，一定要用 <strong>ride</strong>！② 「下車」是 <strong>get off</strong>（兩個 f），不是 get of！③ 「每天」放句尾要分開寫成 <strong>every day</strong>（兩個字）。"
+      },
+      {
+        id: "f-u3-2",
+        unit: "OW3-U3",
+        unitLabel: "OW3 Unit 3",
+        title: "公式二：第三人稱單數動詞加 s/es ＋ 連接詞 and / but",
+        chant: "口訣：只有「他／她／它」一個人（三單），現在式動詞尾巴要穿 s 衣服；一樣用 and，相反用 but！",
+        formulas: [
+          "一般現在式三單：<code>He / She / My mom / John + 動詞-s / -es</code>（例：<code>rides, takes, drives, eats, likes, wants, plays, has</code>）",
+          "對比轉折句：<code>句子 1 , but + 句子 2.</code>（前後動作、交通工具或喜好<strong>不同</strong>時用 <code>but</code>）",
+          "相同並列句：<code>句子 1 , and + 句子 2, too.</code>（前後<strong>一樣</strong>時用 <code>and</code>）"
+        ],
+        tableHeaders: ["主詞類型", "主詞例子", "動詞變化", "否定助動詞"],
+        tableRows: [
+          ["非三單（我/你/複數）", "I, you, we, they, my friends, my sister and I", "原形動詞 (go, ride, have)", "don't + 原形"],
+          ["第三人稱單數（單一他/她/它）", "he, she, it, my mom, Lisa, Tomas", "動詞 + s/es (goes, rides, has)", "doesn't + 原形"]
+        ],
+        examples: [
+          { en: "My mother takes a bus to work, but my father takes the subway.", zh: "我媽媽搭公車上班，但我爸爸搭捷運。" },
+          { en: "John has a rabbit, but Jenny has a turtle.", zh: "約翰養兔子，但珍妮養烏龜。" },
+          { en: "They are tired, but we aren't.", zh: "他們很累，但我們不累。（前面用 are，後面簡答也要用 aren't！）" }
+        ],
+        trap: "⚠️ 陷阱提醒：「My sister and I」是<strong>兩個人（複數）</strong>，所以要用 <strong>don't</strong>，不能用 doesn't！而且前面句子用 Be 動詞（are），後面轉折簡答就要用 <strong>aren't</strong>，不能用 don't！"
+      },
+      {
+        id: "f-u4-1",
+        unit: "OW3-U4",
+        unitLabel: "OW3 Unit 4",
+        title: "公式三：五官感官動詞 (Sense Verbs) ＋ 形容詞",
+        chant: "口訣：看聽聞摸嚐，五官後面直接接形容詞，單數東西記得加 s！",
+        formulas: [
+          "肯定句：<code>主詞 + look(s) / sound(s) / smell(s) / feel(s) / taste(s) + 形容詞</code>",
+          "問感覺（單數）：<code>How does + 單數名詞 + smell / taste / feel / look / sound?</code> → <code>It + 感官動詞s + 形容詞.</code>",
+          "問感覺（複數）：<code>How do + 複數名詞 + feel / taste / look?</code> → <code>They + 感官動詞原形 + 形容詞.</code>"
+        ],
+        tableHeaders: ["感官動詞", "對應五官與意思", "常見搭配形容詞"],
+        tableRows: [
+          ["look(s)", "👀 看起來", "beautiful, ugly, clean, big"],
+          ["sound(s)", "👂 聽起來", "loud, quiet, wonderful, terrible"],
+          ["smell(s)", "👃 聞起來", "great, good, bad, terrible"],
+          ["feel(s)", "✋ 摸起來", "soft, hard, smooth, rough, sticky"],
+          ["taste(s)", "👅 嚐起來", "delicious, sweet, sour, salty, spicy"]
+        ],
+        examples: [
+          { en: "The pizza smells great.", zh: "披薩聞起來很棒。" },
+          { en: "How does the apple taste? It tastes delicious.", zh: "蘋果吃起來怎麼樣？它嚐起來很美味。" },
+          { en: "How do the rabbits feel? They feel soft.", zh: "兔子摸起來怎麼樣？牠們摸起來很柔軟。" }
+        ],
+        trap: "⚠️ 看到 <strong>How does the apple taste?</strong>，問句裡有 does 所以 taste 是原形；但回答 <strong>It tastes delicious.</strong> 沒有 does，所以單數 It 後面的 taste 要加 <strong>s</strong>！"
+      },
+      {
+        id: "f-u4-2",
+        unit: "OW3-U4",
+        unitLabel: "OW3 Unit 4",
+        title: "公式四：Be 動詞現在式 (is / are) vs. 過去式 (was / were)",
+        chant: "口訣：現在 is 變過去 was，現在 are 變過去 were；單數不可數用 was，複數兩個以上用 were！",
+        formulas: [
+          "問「現在」怎麼樣：<code>How is + 單數/不可數?</code> → <code>It is + 形容詞.</code> ／ <code>How are + 複數?</code> → <code>They are + 形容詞.</code>",
+          "問「過去」怎麼樣：<code>How was + 單數/不可數?</code> → <code>It was + 形容詞.</code> ／ <code>How were + 複數?</code> → <code>They were + 形容詞.</code>"
+        ],
+        tableHeaders: ["主詞", "現在式 (Now)", "過去式 (Yesterday / Last...)"],
+        tableRows: [
+          ["I / He / She / It / 單數 / 不可數 (bread, soup)", "am / is", "was (否定 wasn't)"],
+          ["You / We / They / 複數 (grapes, apples)", "are", "were (否定 weren't)"]
+        ],
+        examples: [
+          { en: "How is the bread? It is good.", zh: "麵包（現在）怎麼樣？它很好吃。" },
+          { en: "How was the bread? It was good.", zh: "麵包（那時候）怎麼樣？它很好吃。" },
+          { en: "How were the grapes? They were sweet.", zh: "葡萄（那時候）怎麼樣？它們很甜。" }
+        ],
+        trap: "⚠️ bread（麵包）是不可數名詞，永遠當<strong>單數</strong>看，配 is / was；grapes（葡萄加了 s）是<strong>複數</strong>，配 are / were！"
+      },
+      {
+        id: "f-u9-1",
+        unit: "GF3-U9",
+        unitLabel: "GF3 Unit 9",
+        title: "公式五：形容詞比較級 (-er than) 與最高級 (the -est)",
+        chant: "口訣：兩個比用 -er 配 than（不加 the），三個以上用 the 加 -est！",
+        formulas: [
+          "比較級（兩者比）：<code>A + be + 形容詞-er + than + B.</code>（看到 <code>than</code> 或 <code>..., A or B?</code> 就用比較級）",
+          "最高級（三者以上/範圍內）：<code>主詞 + be + the + 形容詞-est + (in ... / of ...).</code>（看到 <code>the</code>、<code>in the world</code>、<code>in our class</code>、<code>in the shop</code>、<code>of the year</code> 就用最高級）"
+        ],
+        tableHeaders: ["拼字規則", "變化方法", "原級 → 比較級 → 最高級"],
+        tableRows: [
+          ["1. 一般單音節字", "直接加 -er / -est", "tall → taller → tallest；fast → faster → fastest"],
+          ["2. 字尾是 e", "直接加 -r / -st", "wide → wider → widest；large → larger → largest"],
+          ["3. 子音 + y 結尾", "去 y 加 -ier / -iest", "heavy → heavier → heaviest；happy → happier → happiest"],
+          ["4. 短母音+單子音 (CVC)", "重複字尾再加 -er / -est", "big → bigger → biggest；hot → hotter → hottest"]
+        ],
+        examples: [
+          { en: "A car is bigger than a bike.", zh: "汽車比腳踏車大。" },
+          { en: "Which animal is bigger, an elephant or a horse?", zh: "大象和馬哪一隻動物比較大？（兩者選一用比較級）" },
+          { en: "July is the hottest month of the year.", zh: "七月是一年當中最熱的月份。（最高級 + 重複 t）" }
+        ],
+        trap: "⚠️ 最常扣分處：① 比較級前面<strong>絕對不要加 the</strong>！② <strong>hot → hottest</strong>、<strong>big → biggest</strong> 一定要重複最後一個字母！"
+      },
+      {
+        id: "f-u11-1",
+        unit: "GF3-U11",
+        unitLabel: "GF3 Unit 11",
+        title: "公式六：過去式 There was / There were（以前有／沒有）",
+        chant: "口訣：以前有一個用 was a，以前有很多用 were；否定複數沒有任何用 weren't any！",
+        formulas: [
+          "過去單數（一個）：肯定 <code>There was a + 單數名詞</code> ／ 否定 <code>There wasn't a + 單數名詞</code>",
+          "過去複數（兩個以上）：肯定 <code>There were + 數量/some + 複數名詞</code> ／ 否定 <code>There weren't any + 複數名詞</code>",
+          "過去疑問與簡答：<code>Was there a ...?</code> → <code>Yes, there was. / No, there wasn't.</code>；<code>Were there any ...?</code> → <code>Yes, there were. / No, there weren't.</code>"
+        ],
+        tableHeaders: ["過去時間關鍵字", "中文意思", "看到它們就要用過去式 was / were！"],
+        tableRows: [
+          ["yesterday / yesterday morning / yesterday evening", "昨天 / 昨天早上 / 昨天傍晚", "例：It was sunny yesterday morning."],
+          ["last night / last week / last month / last year", "昨晚 / 上週 / 上個月 / 去年", "例：There were three parks last year."],
+          ["in 1958 / in 1990 / in 2008 / fifty years ago", "在 1958 年 / 五十年前", "例：In 1958, there wasn't a cinema."]
+        ],
+        examples: [
+          { en: "In 1958, there were three big parks.", zh: "在 1958 年，有三座大公園。" },
+          { en: "There weren't any trams in 2008.", zh: "在 2008 年，沒有任何路面電車。" },
+          { en: "Was there a library in the town? Yes, there was.", zh: "鎮上以前有圖書館嗎？是的，有。" }
+        ],
+        trap: "⚠️ 看到否定句 <strong>weren't</strong> 後面常搭配 <strong>any</strong>（任何），不是 some！看到 <strong>Bob and Andy</strong> 是兩個人（複數），要用 <strong>were</strong>。"
+      },
+      {
+        id: "f-u12-1",
+        unit: "GF3-U12",
+        unitLabel: "GF3 Unit 12",
+        title: "公式七：過去式 had / didn't have（以前有／沒有）＋ 形容詞 and / but",
+        chant: "口訣：以前「有」用 had，以前「沒有」用 didn't have（打回原形）；同方向用 and，反方向用 but！",
+        formulas: [
+          "過去「擁有」：<code>主詞 + had + 名詞</code>（所有人稱都用 <code>had</code>！）",
+          "過去「沒有」：<code>主詞 + didn't have + 名詞</code>（注意：<code>didn't</code> 後面<strong>只能接原形 have</strong>，絕不可寫 had！）",
+          "形容詞連接：兩個同類（都好或都壞）用 <code>and</code>；一正一反（轉折）用 <code>but</code>"
+        ],
+        tableHeaders: ["連接詞", "使用時機", "GF3 Unit 12 課本經典搭配"],
+        tableRows: [
+          ["and（而且）", "前後語氣一致（兩個優點或同方向）", "kind and friendly（親切又友善）、clever and friendly（聰明又友善）"],
+          ["but（但是）", "前後語氣相反（轉折）", "tired but happy（累但開心）、pretty but shy（漂亮但害羞）、handsome but mean（帥但刻薄）"]
+        ],
+        examples: [
+          { en: "My grandma had long hair when she was young.", zh: "我奶奶年輕時留長頭髮。" },
+          { en: "Bob didn't have brown hair.", zh: "鮑伯以前沒有棕色頭髮。（didn't + 原形 have）" },
+          { en: "The boys were tired but happy.", zh: "男孩們很累但是很開心。" }
+        ],
+        trap: "⚠️ 必考改錯題：❌ He didn't had a car. → ✅ He didn't <strong>have</strong> a car.（看到 didn't，had 要立刻變回原形 have！）"
+      }
+    ];
+
+    /* =========================================================================
+       考前複習核心資料 2：原始影像（PDF）內的全部文法題目 (ORIGINAL_GRAMMAR_BANK)
+       - 完整整理自竹林小三雙語班講義（OW3 U3 WS2–5、OW3 U4、GF3 U9, 11, 12）與週考卷
+       - 支援「考前遮答案複習」＋「一鍵送入自動改考卷引擎實戰測驗」
+       ========================================================================= */
+    const ORIGINAL_GRAMMAR_BANK = [
+      // ==================== OW3 Unit 3 Worksheet 2 (第 5 頁) ====================
+      {
+        id: "orig-u3-ws2-01", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 2 (P.5 填空)", formulaRef: "公式一：交通動詞與簡答",
+        type: "fill", weakSpot: false,
+        promptZh: "【原卷填空】填入正確的簡答否定助動詞（don't / doesn't）：",
+        promptEn: "A: I ride my bike to work.  B: I ___. I take a bus.",
+        hint: "主詞是 I，且後面說搭公車（不同方式），否定簡答用 do 的否定縮寫",
+        answer: "don't",
+        speakText: "I ride my bike to work. I don't. I take a bus.",
+        explanation: "A 說騎腳踏車，B 改搭公車（不一樣），主詞為 I，所以用否定簡答 I don't."
+      },
+      {
+        id: "orig-u3-ws2-02", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 2 (P.5 填空)", formulaRef: "公式一：交通動詞與三單簡答",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷填空改選】選出正確填入兩格的詞：",
+        promptEn: "A: My mom ___ her car to work.  B: My mom ___, too.",
+        options: ["drives / does", "drive / do", "takes / does", "drives / is"],
+        answer: "drives / does",
+        speakText: "My mom drives her car to work. My mom does, too.",
+        explanation: "開車用 drive，主詞 My mom 是第三人稱單數所以加 s 變 drives；B 說「我媽媽也是」用 does, too。"
+      },
+      {
+        id: "orig-u3-ws2-03", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 2 (P.5 填空)", formulaRef: "公式一：交通動詞與三單簡答",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷填空改選】選出正確填入兩格的詞：",
+        promptEn: "A: My brother ___ a train to school.  B: My brother ___. He walks.",
+        options: ["takes / doesn't", "rides / doesn't", "take / don't", "takes / don't"],
+        answer: "takes / doesn't",
+        speakText: "My brother takes a train to school. My brother doesn't. He walks.",
+        explanation: "搭火車用 take，My brother 是三單所以用 takes；後面說 He walks（不一樣），否定簡答用 doesn't。"
+      },
+      {
+        id: "orig-u3-ws2-04", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 2 (P.5 圈錯訂正)", formulaRef: "公式二：複數主詞用原形",
+        type: "error", weakSpot: false,
+        promptZh: "【原卷圈錯訂正】點選句子裡錯誤的地方，再選出正確改法：",
+        segments: [
+          { id: "s1", text: "My friends" },
+          { id: "s2", text: "goes" },
+          { id: "s3", text: "on vacation" },
+          { id: "s4", text: "every summer." }
+        ],
+        errorSegmentId: "s2",
+        fixOptions: ["go", "going", "went", "is go"],
+        answerFix: "go",
+        speakText: "My friends go on vacation every summer.",
+        explanation: "My friends（我的朋友們）是複數，現在式動詞不可加 es，要改回原形 go。"
+      },
+      {
+        id: "orig-u3-ws2-05", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 2 (P.5 圈錯訂正)", formulaRef: "公式一：every day 拼法",
+        type: "error", weakSpot: false,
+        promptZh: "【原卷圈錯訂正】點選句子裡錯誤的地方，再選出正確改法：",
+        segments: [
+          { id: "s1", text: "I walk" },
+          { id: "s2", text: "to the park" },
+          { id: "s3", text: "everyday." }
+        ],
+        errorSegmentId: "s3",
+        fixOptions: ["every day.", "every days.", "all day.", "every-day."],
+        answerFix: "every day.",
+        speakText: "I walk to the park every day.",
+        explanation: "放在句尾表示「每天」的時間副詞要分開寫成兩個字：every day。"
+      },
+      {
+        id: "orig-u3-ws2-06", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 2 (P.5 圈錯訂正)", formulaRef: "公式二：複數主詞用 don't",
+        type: "error", weakSpot: true,
+        promptZh: "【原卷圈錯訂正】點選句子裡錯誤的地方，再選出正確改法：",
+        segments: [
+          { id: "s1", text: "My sister and I" },
+          { id: "s2", text: "doesn't" },
+          { id: "s3", text: "ride bikes" },
+          { id: "s4", text: "to school." }
+        ],
+        errorSegmentId: "s2",
+        fixOptions: ["don't", "aren't", "isn't", "not"],
+        answerFix: "don't",
+        speakText: "My sister and I don't ride bikes to school.",
+        explanation: "My sister and I 是「兩個人（複數）」，否定助動詞要用 don't，不能用 doesn't。"
+      },
+      {
+        id: "orig-u3-ws2-07", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 2 (P.5 圈錯訂正)", formulaRef: "公式一：ride bike / get off",
+        type: "error", weakSpot: false,
+        promptZh: "【原卷圈錯訂正】點選句子裡錯誤的地方，再選出正確改法：",
+        segments: [
+          { id: "s1", text: "I don't" },
+          { id: "s2", text: "take" },
+          { id: "s3", text: "my bike" },
+          { id: "s4", text: "to school." }
+        ],
+        errorSegmentId: "s2",
+        fixOptions: ["ride", "drive", "walk", "rides"],
+        answerFix: "ride",
+        speakText: "I don't ride my bike to school.",
+        explanation: "騎腳踏車固定用 ride，不用 take；前面已有 don't，所以用原形 ride。"
+      },
+      {
+        id: "orig-u3-ws2-08", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 2 (P.5 圈錯訂正)", formulaRef: "公式一：get off 下車",
+        type: "error", weakSpot: true,
+        promptZh: "【原卷圈錯訂正】點選句子裡錯誤的地方，再選出正確改法：",
+        segments: [
+          { id: "s1", text: "I get" },
+          { id: "s2", text: "of" },
+          { id: "s3", text: "my bike" },
+          { id: "s4", text: "and park it." }
+        ],
+        errorSegmentId: "s2",
+        fixOptions: ["off", "on", "out", "down"],
+        answerFix: "off",
+        speakText: "I get off my bike and park it.",
+        explanation: "「下車」片語是 get off（兩個 f），不是 get of。"
+      },
+      {
+        id: "orig-u3-ws2-09", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 2 (P.5 選擇)", formulaRef: "公式一：How 問交通方式",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷選擇】選出正確的疑問詞：",
+        promptEn: "___ do you get to school?",
+        options: ["How", "What", "Where", "Who"],
+        answer: "How",
+        speakText: "How do you get to school?",
+        explanation: "問「如何／怎麼去學校」使用疑問詞 How。"
+      },
+      {
+        id: "orig-u3-ws2-10", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 2 (P.5 重組)", formulaRef: "公式一：三單否定與肯定句",
+        type: "unscramble", weakSpot: false,
+        promptZh: "【原卷重組】依序點擊字卡重組正確句子：",
+        chips: ["Tomas", "doesn't", "walk", "to", "school.", "He", "takes", "the", "bus."],
+        answer: "Tomas doesn't walk to school. He takes the bus.",
+        speakText: "Tomas doesn't walk to school. He takes the bus.",
+        explanation: "第一句 Tomas doesn't walk to school.（doesn't 後接原形 walk），第二句 He takes the bus.（三單 takes）。"
+      },
+      {
+        id: "orig-u3-ws2-11", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 2 (P.5 重組)", formulaRef: "公式一：ride skateboard",
+        type: "unscramble", weakSpot: false,
+        promptZh: "【原卷重組】依序點擊字卡重組正確句子：",
+        chips: ["My", "aunt", "rides", "her", "skateboard", "to", "school."],
+        answer: "My aunt rides her skateboard to school.",
+        speakText: "My aunt rides her skateboard to school.",
+        explanation: "主詞 My aunt + 動詞 rides + her skateboard + 地點 to school."
+      },
+
+      // ==================== OW3 Unit 3 Worksheet 3, 4, 5 (第 6–8 頁) ====================
+      {
+        id: "orig-u3-ws3-01", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 3 (P.6 造句)", formulaRef: "公式二：but 連接對比句",
+        type: "unscramble", weakSpot: false,
+        promptZh: "【原卷造句重組】用 but 比較媽媽與爸爸喜歡的餐點：",
+        chips: ["My mom", "likes", "spaghetti,", "but", "my dad", "likes", "hamburgers."],
+        answer: "My mom likes spaghetti, but my dad likes hamburgers.",
+        speakText: "My mom likes spaghetti, but my dad likes hamburgers.",
+        explanation: "前後喜歡的東西不同，用逗號加 but 連接，兩邊三單主詞後都用 likes。"
+      },
+      {
+        id: "orig-u3-ws3-02", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 3 (P.6 看表填空)", formulaRef: "公式二：三單動詞 has & but",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷看表完成句子】選出正確的動詞與連接詞：",
+        promptEn: "John ___ a rabbit, ___ Jenny has a turtle.",
+        options: ["has / but", "have / but", "has / and", "have / and"],
+        answer: "has / but",
+        speakText: "John has a rabbit, but Jenny has a turtle.",
+        explanation: "John 是第三人稱單數，「養／有」用 has；養的寵物不同（兔子 vs 烏龜），用 but 連接。"
+      },
+      {
+        id: "orig-u3-ws4-01", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 4 (P.7 問答)", formulaRef: "公式一：Does 疑問句與簡答",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷看表問答】Tomas 走路去上學，選出最正確的回答：",
+        promptEn: "Q: Does Tomas ride a scooter to school?  A: ___",
+        options: [
+          "No, he doesn't. He walks to school.",
+          "No, he don't. He walks to school.",
+          "No, he doesn't. He walk to school.",
+          "Yes, he does. He walks to school."
+        ],
+        answer: "No, he doesn't. He walks to school.",
+        speakText: "Does Tomas ride a scooter to school? No, he doesn't. He walks to school.",
+        explanation: "否定簡答用 No, he doesn't.；後面陳述事實主詞是 He（三單），walk 要加 s 變 walks。"
+      },
+      {
+        id: "orig-u3-ws5-01", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 5 (P.3 / P.8 選擇)", formulaRef: "公式二：Be 動詞對稱簡答",
+        type: "choice", weakSpot: true,
+        promptZh: "【原卷選擇】選出正確的簡答詞：",
+        promptEn: "They are tired, but we ___.",
+        options: ["aren't", "don't", "isn't", "doesn't"],
+        answer: "aren't",
+        speakText: "They are tired, but we aren't.",
+        explanation: "前面句子是用 Be 動詞 are（They are tired），所以後面簡答也要用 Be 動詞的否定 aren't，不能用 don't！"
+      },
+      {
+        id: "orig-u3-ws5-02", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 5 (P.3 / P.8 選擇)", formulaRef: "公式一：I do, too. 簡答",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷選擇】選出正確的回應：",
+        promptEn: "A: He rides his bike to school.  B: ___",
+        options: ["I do, too.", "I does, too.", "I am, too.", "I don't, too."],
+        answer: "I do, too.",
+        speakText: "He rides his bike to school. I do, too.",
+        explanation: "表達「我也是」且原句是一般動詞 rides，主詞是 I，所以回答 I do, too."
+      },
+      {
+        id: "orig-u3-ws5-03", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 5 (P.3 / P.8 選擇)", formulaRef: "公式一：三單否定簡答 doesn't",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷選擇】選出正確的簡答詞：",
+        promptEn: "A: My mom cooks every day.  B: My mom ___. We usually eat out.",
+        options: ["doesn't", "don't", "isn't", "does"],
+        answer: "doesn't",
+        speakText: "My mom cooks every day. My mom doesn't. We usually eat out.",
+        explanation: "我們通常外食（eat out），代表我媽媽沒有每天煮，主詞 My mom 是三單，用 doesn't。"
+      },
+      {
+        id: "orig-u3-ws5-04", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 5 (P.3 / P.8 圈錯訂正)", formulaRef: "公式一：ride skateboard",
+        type: "error", weakSpot: false,
+        promptZh: "【原卷圈錯訂正】點選錯誤的地方，再選正確改法：",
+        segments: [
+          { id: "s1", text: "I usually" },
+          { id: "s2", text: "take" },
+          { id: "s3", text: "my skateboard" },
+          { id: "s4", text: "to the park." }
+        ],
+        errorSegmentId: "s2",
+        fixOptions: ["ride", "rides", "drive", "walk"],
+        answerFix: "ride",
+        speakText: "I usually ride my skateboard to the park.",
+        explanation: "玩滑板／騎滑板車要用 ride，不用 take。"
+      },
+      {
+        id: "orig-u3-ws5-05", category: "grammar", unit: "OW3-U3", origGroup: "OW3-U3",
+        source: "OW3 U3 Worksheet 5 (P.3 / P.8 重組)", formulaRef: "公式一：get off & park it",
+        type: "unscramble", weakSpot: false,
+        promptZh: "【原卷重組】依序點擊字卡重組正確句子：",
+        chips: ["When", "I", "get home,", "I", "get off", "my bike", "and", "park it."],
+        answer: "When I get home, I get off my bike and park it.",
+        speakText: "When I get home, I get off my bike and park it.",
+        explanation: "When I get home（當我回到家時）, I get off my bike and park it.（我下車並把車停好）。"
+      },
+
+      // ==================== OW3 Unit 4 (第 10–11 頁) ====================
+      {
+        id: "orig-u4-01", category: "grammar", unit: "OW3-U4", origGroup: "OW3-U4",
+        source: "OW3 U4 講義句型 (P.10)", formulaRef: "公式三：感官動詞 + 形容詞",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷句型】選出正確的感官動詞：",
+        promptEn: "The pizza ___ great, and the drum ___ loud.",
+        options: ["smells / sounds", "smell / sound", "looks / feels", "tastes / feels"],
+        answer: "smells / sounds",
+        speakText: "The pizza smells great, and the drum sounds loud.",
+        explanation: "披薩「聞起來」用 smells，鼓「聽起來」大聲用 sounds；兩者都是單數，動詞都要加 s。"
+      },
+      {
+        id: "orig-u4-02", category: "grammar", unit: "OW3-U4", origGroup: "OW3-U4",
+        source: "OW3 U4 講義句型 (P.10)", formulaRef: "公式三：單數感官動詞問答",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷句型問答】選出正確的問句與答句組合：",
+        promptEn: "Q: How ___ the apple taste?  A: It ___ delicious.",
+        options: ["does / tastes", "do / taste", "does / taste", "is / tastes"],
+        answer: "does / tastes",
+        speakText: "How does the apple taste? It tastes delicious.",
+        explanation: "the apple 是單數，問句用助動詞 does（後面 taste 用原形）；答句 It 是三單，動詞要加 s 變 tastes。"
+      },
+      {
+        id: "orig-u4-03", category: "grammar", unit: "OW3-U4", origGroup: "OW3-U4",
+        source: "OW3 U4 講義句型 (P.10)", formulaRef: "公式三：複數感官動詞問答",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷句型問答】選出正確的問句與答句組合：",
+        promptEn: "Q: How ___ the rabbits feel?  A: They ___ soft.",
+        options: ["do / feel", "does / feels", "are / feel", "do / feels"],
+        answer: "do / feel",
+        speakText: "How do the rabbits feel? They feel soft.",
+        explanation: "the rabbits 是複數，問句用 do，答句 They 後面接原形 feel。"
+      },
+      {
+        id: "orig-u4-04", category: "grammar", unit: "OW3-U4", origGroup: "OW3-U4",
+        source: "OW3 U4 講義句型 (P.11)", formulaRef: "公式四：Be 動詞過去式 was / were",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷句型問答】用「過去式」詢問麵包和葡萄怎麼樣：",
+        promptEn: "How ___ the bread? It ___ good. / How ___ the grapes? They ___ sweet.",
+        options: ["was / was / were / were", "is / is / are / are", "were / were / was / was", "was / were / were / was"],
+        answer: "was / was / were / were",
+        speakText: "How was the bread? It was good. How were the grapes? They were sweet.",
+        explanation: "bread 是不可數名詞（單數）配 was；grapes 是複數配 were。"
+      },
+
+      // ==================== GF3 Unit 9 Worksheet (第 12 頁) ====================
+      {
+        id: "orig-u9-01", category: "grammar", unit: "GF3-U9", origGroup: "GF3-U9",
+        source: "GF3 U9 Worksheet B (P.12)", formulaRef: "公式五：比較級 -er than",
+        type: "choice", weakSpot: true,
+        promptZh: "【原卷選擇】選出正確的比較級或最高級：",
+        promptEn: "A car is ___ a bike.",
+        options: ["bigger than", "the bigger than", "biggest than", "big than"],
+        answer: "bigger than",
+        speakText: "A car is bigger than a bike.",
+        explanation: "兩者比較用「形容詞-er + than」，不可加 the；big 是 CVC 短母音，重複 g 變成 bigger。"
+      },
+      {
+        id: "orig-u9-02", category: "grammar", unit: "GF3-U9", origGroup: "GF3-U9",
+        source: "GF3 U9 Worksheet B (P.12)", formulaRef: "公式五：最高級 the -est",
+        type: "choice", weakSpot: true,
+        promptZh: "【原卷選擇】選出正確的最高級：",
+        promptEn: "The blue whale is ___ animal in the world.",
+        options: ["the largest", "larger than", "largest", "the larger"],
+        answer: "the largest",
+        speakText: "The blue whale is the largest animal in the world.",
+        explanation: "看到範圍 in the world 要用最高級「the + 形容詞-est」；large 字尾已有 e，加 st 變 the largest。"
+      },
+      {
+        id: "orig-u9-03", category: "grammar", unit: "GF3-U9", origGroup: "GF3-U9",
+        source: "GF3 U9 Worksheet B (P.12)", formulaRef: "公式五：子音+y 去 y 加 ier",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷選擇】選出正確的比較級：",
+        promptEn: "An elephant is ___ a dog.",
+        options: ["heavier than", "heavyer than", "the heaviest", "heavy than"],
+        answer: "heavier than",
+        speakText: "An elephant is heavier than a dog.",
+        explanation: "heavy 是子音 + y 結尾，比較級要去 y 加 ier，變成 heavier than。"
+      },
+      {
+        id: "orig-u9-04", category: "grammar", unit: "GF3-U9", origGroup: "GF3-U9",
+        source: "GF3 U9 Worksheet C (P.12 填空)", formulaRef: "公式五：比較級填空",
+        type: "fill", weakSpot: false,
+        promptZh: "【原卷填空】填入括號內形容詞 (fast) 的正確變化：",
+        promptEn: "A cheetah is ___ than a horse. (fast)",
+        hint: "看到 than 要用比較級 (-er)",
+        answer: "faster",
+        speakText: "A cheetah is faster than a horse.",
+        explanation: "句中有 than，表示兩者比較，fast 直接加 er 變成 faster。"
+      },
+      {
+        id: "orig-u9-05", category: "grammar", unit: "GF3-U9", origGroup: "GF3-U9",
+        source: "GF3 U9 Worksheet C (P.12 填空)", formulaRef: "公式五：最高級填空",
+        type: "fill", weakSpot: false,
+        promptZh: "【原卷填空】填入括號內形容詞 (small) 的正確變化：",
+        promptEn: "This is the ___ box in the room. (small)",
+        hint: "前面已有 the，且有範圍 in the room，用最高級 (-est)",
+        answer: "smallest",
+        speakText: "This is the smallest box in the room.",
+        explanation: "前面有 the 且範圍是 in the room，用最高級 smallest。"
+      },
+      {
+        id: "orig-u9-06", category: "grammar", unit: "GF3-U9", origGroup: "GF3-U9",
+        source: "GF3 U9 Worksheet E (P.12 選擇)", formulaRef: "公式五：兩者擇一用比較級",
+        type: "choice", weakSpot: true,
+        promptZh: "【原卷選擇】選出正確答案：",
+        promptEn: "Which animal is ___, an elephant or a horse?",
+        options: ["bigger", "the biggest", "big", "biggest"],
+        answer: "bigger",
+        speakText: "Which animal is bigger, an elephant or a horse?",
+        explanation: "大象和馬是「兩者比較」（A or B），要用比較級 bigger，不要用最高級。"
+      },
+      {
+        id: "orig-u9-07", category: "grammar", unit: "GF3-U9", origGroup: "GF3-U9",
+        source: "GF3 U9 Worksheet E (P.12 選擇)", formulaRef: "公式五：最高級 the -est",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷選擇】選出正確答案：",
+        promptEn: "The cake is ___ in the shop.",
+        options: ["the cheapest", "cheaper", "cheapest", "the cheaper"],
+        answer: "the cheapest",
+        speakText: "The cake is the cheapest in the shop.",
+        explanation: "in the shop（整間店裡）是三者以上範圍，最高級前面一定要加 the → the cheapest。"
+      },
+      {
+        id: "orig-u9-08", category: "grammar", unit: "GF3-U9", origGroup: "GF3-U9",
+        source: "GF3 U9 Worksheet E (P.12 選擇)", formulaRef: "公式五：字尾 e 加 r",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷選擇】選出正確答案：",
+        promptEn: "River A is ___ than River B.",
+        options: ["wider", "widest", "wide", "the wider"],
+        answer: "wider",
+        speakText: "River A is wider than River B.",
+        explanation: "有 than 用比較級；wide 字尾已有 e，加 r 變成 wider。"
+      },
+      {
+        id: "orig-u9-09", category: "grammar", unit: "GF3-U9", origGroup: "GF3-U9",
+        source: "GF3 U9 Worksheet E (P.12 選擇)", formulaRef: "公式五：CVC 重複字尾",
+        type: "choice", weakSpot: true,
+        promptZh: "【原卷選擇】選出正確拼法：",
+        promptEn: "July is the ___ month of the year.",
+        options: ["hottest", "hotest", "hotter", "hot"],
+        answer: "hottest",
+        speakText: "July is the hottest month of the year.",
+        explanation: "前面有 the 且範圍是 of the year，用最高級；hot 是短母音 + 單子音，要重複 t 變成 hottest。"
+      },
+
+      // ==================== GF3 Unit 11 Worksheet (第 13 頁) ====================
+      {
+        id: "orig-u11-01", category: "grammar", unit: "GF3-U11", origGroup: "GF3-U11",
+        source: "GF3 U11 Worksheet A (P.13)", formulaRef: "公式六：There were + 複數",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷圈選】選出正確的過去式動詞：",
+        promptEn: "In 1958, there ___ three big parks.",
+        options: ["were", "was", "are", "is"],
+        answer: "were",
+        speakText: "In 1958, there were three big parks.",
+        explanation: "In 1958 是過去時間，three big parks 是複數，所以用 there were。"
+      },
+      {
+        id: "orig-u11-02", category: "grammar", unit: "GF3-U11", origGroup: "GF3-U11",
+        source: "GF3 U11 Worksheet A (P.13)", formulaRef: "公式六：There weren't any",
+        type: "choice", weakSpot: true,
+        promptZh: "【原卷圈選】選出正確的否定過去式：",
+        promptEn: "There ___ cinemas fifty years ago.",
+        options: ["weren't any", "wasn't any", "aren't any", "weren't a"],
+        answer: "weren't any",
+        speakText: "There weren't any cinemas fifty years ago.",
+        explanation: "fifty years ago（五十年前）是過去時間，cinemas 是複數，否定用 There weren't any。"
+      },
+      {
+        id: "orig-u11-03", category: "grammar", unit: "GF3-U11", origGroup: "GF3-U11",
+        source: "GF3 U11 Worksheet A (P.13)", formulaRef: "公式六：There was + 單數",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷圈選】選出正確的過去式動詞：",
+        promptEn: "In 2008, there ___ one bus station.",
+        options: ["was", "were", "is", "are"],
+        answer: "was",
+        speakText: "In 2008, there was one bus station.",
+        explanation: "In 2008 是過去時間，one bus station 是單數，所以用 there was。"
+      },
+      {
+        id: "orig-u11-04", category: "grammar", unit: "GF3-U11", origGroup: "GF3-U11",
+        source: "GF3 U11 Worksheet C (P.13 造句)", formulaRef: "公式六：There wasn't a",
+        type: "unscramble", weakSpot: false,
+        promptZh: "【原卷造句重組】重組出「1958 年以前沒有電影院」：",
+        chips: ["In 1958,", "there", "wasn't", "a", "cinema."],
+        answer: "In 1958, there wasn't a cinema.",
+        speakText: "In 1958, there wasn't a cinema.",
+        explanation: "單數否定「過去沒有一個…」用 there wasn't a + 單數名詞。"
+      },
+      {
+        id: "orig-u11-05", category: "grammar", unit: "GF3-U11", origGroup: "GF3-U11",
+        source: "GF3 U11 Worksheet D (P.13 選擇)", formulaRef: "公式六：過去時間關鍵字",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷選擇】選出正確的時間詞：",
+        promptEn: "It was rainy ___ morning.",
+        options: ["yesterday", "tomorrow", "every", "now"],
+        answer: "yesterday",
+        speakText: "It was rainy yesterday morning.",
+        explanation: "動詞是過去式 was，搭配過去時間 yesterday morning（昨天早上）。"
+      },
+      {
+        id: "orig-u11-06", category: "grammar", unit: "GF3-U11", origGroup: "GF3-U11",
+        source: "GF3 U11 Worksheet D (P.13 選擇)", formulaRef: "公式六：否定複數配 any",
+        type: "choice", weakSpot: true,
+        promptZh: "【原卷選擇】選出正確的詞填入空格：",
+        promptEn: "There weren't ___ trams in the town.",
+        options: ["any", "a", "some", "an"],
+        answer: "any",
+        speakText: "There weren't any trams in the town.",
+        explanation: "否定句（weren't）後面接複數名詞（trams）時，搭配 any（任何）。"
+      },
+      {
+        id: "orig-u11-07", category: "grammar", unit: "GF3-U11", origGroup: "GF3-U11",
+        source: "GF3 U11 Worksheet D (P.13 選擇)", formulaRef: "公式六：複數 were vs 單數 was",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷選擇】選出兩格正確的過去式 Be 動詞：",
+        promptEn: "Bob and Andy ___ at school yesterday. Our teacher ___ there, too.",
+        options: ["were / was", "was / was", "were / were", "was / were"],
+        answer: "were / was",
+        speakText: "Bob and Andy were at school yesterday. Our teacher was there, too.",
+        explanation: "Bob and Andy 是兩個人（複數）配 were；Our teacher 是一位老師（單數）配 was。"
+      },
+
+      // ==================== GF3 Unit 12 Worksheet (第 14 頁) ====================
+      {
+        id: "orig-u12-01", category: "grammar", unit: "GF3-U12", origGroup: "GF3-U12",
+        source: "GF3 U12 Worksheet C (P.14 選擇)", formulaRef: "公式七：過去式 had / didn't have",
+        type: "choice", weakSpot: true,
+        promptZh: "【原卷選擇】選出正確的否定過去式：",
+        promptEn: "Grandpa ___ a computer when he was a boy.",
+        options: ["didn't have", "didn't had", "don't have", "wasn't have"],
+        answer: "didn't have",
+        speakText: "Grandpa didn't have a computer when he was a boy.",
+        explanation: "過去沒有用 didn't have，切記 didn't 後面必須接原形 have，不可寫 had！"
+      },
+      {
+        id: "orig-u12-02", category: "grammar", unit: "GF3-U12", origGroup: "GF3-U12",
+        source: "GF3 U12 Worksheet C (P.14 選擇)", formulaRef: "公式七：形容詞轉折用 but",
+        type: "choice", weakSpot: false,
+        promptZh: "【原卷選擇】選出正確的連接詞：",
+        promptEn: "The boys were tired ___ happy after the game.",
+        options: ["but", "and", "or", "so"],
+        answer: "but",
+        speakText: "The boys were tired but happy after the game.",
+        explanation: "tired（累）和 happy（開心）一負一正、語氣轉折，所以用 but。"
+      },
+      {
+        id: "orig-u12-03", category: "grammar", unit: "GF3-U12", origGroup: "GF3-U12",
+        source: "GF3 U12 Worksheet E (P.14 圈錯訂正)", formulaRef: "公式四：They 配 were",
+        type: "error", weakSpot: false,
+        promptZh: "【原卷圈錯訂正】點選錯誤的地方並修正：",
+        segments: [
+          { id: "s1", text: "They" },
+          { id: "s2", text: "was" },
+          { id: "s3", text: "very happy" },
+          { id: "s4", text: "yesterday." }
+        ],
+        errorSegmentId: "s2",
+        fixOptions: ["were", "are", "is", "had"],
+        answerFix: "were",
+        speakText: "They were very happy yesterday.",
+        explanation: "They 是複數主詞，過去式 Be 動詞要用 were，不可用 was。"
+      },
+      {
+        id: "orig-u12-04", category: "grammar", unit: "GF3-U12", origGroup: "GF3-U12",
+        source: "GF3 U12 Worksheet E (P.14 圈錯訂正)", formulaRef: "公式七：didn't + 原形 have",
+        type: "error", weakSpot: true,
+        promptZh: "【原卷圈錯訂正】點選錯誤的地方並修正：",
+        segments: [
+          { id: "s1", text: "He" },
+          { id: "s2", text: "didn't" },
+          { id: "s3", text: "had" },
+          { id: "s4", text: "a red bike." }
+        ],
+        errorSegmentId: "s3",
+        fixOptions: ["have", "has", "having", "was"],
+        answerFix: "have",
+        speakText: "He didn't have a red bike.",
+        explanation: "didn't 是過去式助動詞（照妖鏡），後面的動詞要變回原形 have！"
+      },
+      {
+        id: "orig-u12-05", category: "grammar", unit: "GF3-U12", origGroup: "GF3-U12",
+        source: "GF3 U12 Worksheet E (P.14 圈錯訂正)", formulaRef: "公式七：同方向形容詞用 and",
+        type: "error", weakSpot: false,
+        promptZh: "【原卷圈錯訂正】點選錯誤的地方並修正：",
+        segments: [
+          { id: "s1", text: "Lucy was" },
+          { id: "s2", text: "clever" },
+          { id: "s3", text: "but" },
+          { id: "s4", text: "friendly." }
+        ],
+        errorSegmentId: "s3",
+        fixOptions: ["and", "or", "so", "too"],
+        answerFix: "and",
+        speakText: "Lucy was clever and friendly.",
+        explanation: "clever（聰明）和 friendly（友善）都是優點（同方向），要用 and 連接，不可用 but。"
+      },
+      {
+        id: "orig-u12-06", category: "grammar", unit: "GF3-U12", origGroup: "GF3-U12",
+        source: "GF3 U12 Worksheet F (P.14 重組)", formulaRef: "公式七：didn't have 重組",
+        type: "unscramble", weakSpot: true,
+        promptZh: "【原卷重組】依序點擊字卡重組正確句子：",
+        chips: ["Bob", "didn't", "have", "brown", "hair."],
+        answer: "Bob didn't have brown hair.",
+        speakText: "Bob didn't have brown hair.",
+        explanation: "主詞 Bob + 否定過去式 didn't have + 受詞 brown hair."
+      },
+
+      // ==================== 竹林小三雙語班週考 (第 15–18 頁) ====================
+      {
+        id: "orig-wk-b01", category: "grammar", unit: "OW3-U3", origGroup: "WEEKLY",
+        source: "竹林週考 B.選擇 #1 (P.15)", formulaRef: "公式一：drive + does",
+        type: "choice", weakSpot: false,
+        promptZh: "【週考原題】選出正確填入兩格的詞：",
+        promptEn: "A: My dad ___ a car to work.  B: My dad ___, too.",
+        options: ["drives ; does", "drive ; do", "drives ; do", "takes ; does"],
+        answer: "drives ; does",
+        speakText: "My dad drives a car to work. My dad does, too.",
+        explanation: "開車用 drive，三單 My dad 加 s 變 drives；簡答「也是」用 does, too。"
+      },
+      {
+        id: "orig-wk-b02", category: "grammar", unit: "GF3-U9", origGroup: "WEEKLY",
+        source: "竹林週考 B.選擇 #4 (P.15 ⚠️實戰易錯)", formulaRef: "防雷公式 1：比較級不可加 the",
+        type: "choice", weakSpot: true,
+        promptZh: "【週考原題 ⚠️易錯必看】選出正確的比較級：",
+        promptEn: "Winter is ___ than fall.",
+        options: ["colder", "the colder", "coldest", "the coldest"],
+        answer: "colder",
+        speakText: "Winter is colder than fall.",
+        explanation: "句中有 than（比較兩者），直接用 colder，絕對不可多加 the！"
+      },
+      {
+        id: "orig-wk-b03", category: "grammar", unit: "GF3-U9", origGroup: "WEEKLY",
+        source: "竹林週考 B.選擇 #5 (P.15)", formulaRef: "公式五：最高級 the -est",
+        type: "choice", weakSpot: false,
+        promptZh: "【週考原題】選出正確的最高級：",
+        promptEn: "Tim is ___ boy in his family.",
+        options: ["the youngest", "younger", "youngest", "the younger"],
+        answer: "the youngest",
+        speakText: "Tim is the youngest boy in his family.",
+        explanation: "in his family（整個家裡）是範圍最高級，一定要加 the → the youngest。"
+      },
+      {
+        id: "orig-wk-b04", category: "grammar", unit: "GF3-U11", origGroup: "WEEKLY",
+        source: "竹林週考 B.選擇 #6 (P.15 ⚠️實戰易錯)", formulaRef: "防雷公式 4：There 句型配 Be 動詞",
+        type: "choice", weakSpot: true,
+        promptZh: "【週考原題 ⚠️易錯必看】選出正確的疑問句開頭：",
+        promptEn: "___ there a lot of parks in the city?",
+        options: ["Are", "Does", "Do", "Is"],
+        answer: "Are",
+        speakText: "Are there a lot of parks in the city?",
+        explanation: "There is / are 問句只能用 Be 動詞！a lot of parks 是複數，所以用 Are，不能用 Does！"
+      },
+      {
+        id: "orig-wk-b05", category: "grammar", unit: "GF3-U11", origGroup: "WEEKLY",
+        source: "竹林週考 B.選擇 #7 (P.15)", formulaRef: "公式六：Was there 簡答",
+        type: "choice", weakSpot: false,
+        promptZh: "【週考原題】選出正確的簡答：",
+        promptEn: "Q: Was there a library near your house?  A: ___",
+        options: ["Yes, there was.", "Yes, it was.", "Yes, there were.", "Yes, there is."],
+        answer: "Yes, there was.",
+        speakText: "Was there a library near your house? Yes, there was.",
+        explanation: "用 Was there 問，回答也要用 there was（不可換成 it）。"
+      },
+      {
+        id: "orig-wk-b06", category: "grammar", unit: "GF3-U11", origGroup: "WEEKLY",
+        source: "竹林週考 B.選擇 #8 (P.15 ⚠️實戰易錯)", formulaRef: "防雷公式 5：昨晚是 last night",
+        type: "choice", weakSpot: true,
+        promptZh: "【週考原題 ⚠️易錯必看】選出正確的過去時間：",
+        promptEn: "I couldn't sleep well ___.",
+        options: ["last night", "this night", "tomorrow night", "every night"],
+        answer: "last night",
+        speakText: "I couldn't sleep well last night.",
+        explanation: "couldn't 是過去式，「昨天晚上」英文固定用 last night，不說 this night。"
+      },
+      {
+        id: "orig-wk-b07", category: "grammar", unit: "GF3-U11", origGroup: "WEEKLY",
+        source: "竹林週考 B.選擇 #10 (P.16)", formulaRef: "公式六：There were + 過去年份",
+        type: "choice", weakSpot: false,
+        promptZh: "【週考原題】選出正確的句型：",
+        promptEn: "___ many old houses in the town in 1990.",
+        options: ["There were", "There are", "There was", "They were"],
+        answer: "There were",
+        speakText: "There were many old houses in the town in 1990.",
+        explanation: "in 1990 是過去時間，many old houses 是複數，表示「以前有…」用 There were。"
+      },
+      {
+        id: "orig-wk-b08", category: "grammar", unit: "OW3-U3", origGroup: "WEEKLY",
+        source: "竹林週考 B.選擇 #13 (P.16 ⚠️實戰易錯)", formulaRef: "防雷公式 3：Does 後面動詞回原形",
+        type: "choice", weakSpot: true,
+        promptZh: "【週考原題 ⚠️易錯必看】選出正確的問句動詞：",
+        promptEn: "___ Tom ___ his bike to school every morning?",
+        options: ["Does / ride", "Does / rides", "Do / ride", "Is / riding"],
+        answer: "Does / ride",
+        speakText: "Does Tom ride his bike to school every morning?",
+        explanation: "主詞 Tom 是三單，問句用 Does；但 Does 是照妖鏡，後面的動詞 ride 一定要變回原形，不可加 s！"
+      },
+      {
+        id: "orig-wk-c01", category: "grammar", unit: "GF3-U11", origGroup: "WEEKLY",
+        source: "竹林週考 C.重組 #1 (P.16 ⚠️實戰易錯)", formulaRef: "防雷公式 6：時間放句尾",
+        type: "unscramble", weakSpot: true,
+        promptZh: "【週考原題 ⚠️易錯必看】依序點擊字卡重組正確句子：",
+        chips: ["My friend", "and I", "went", "swimming", "last week."],
+        answer: "My friend and I went swimming last week.",
+        speakText: "My friend and I went swimming last week.",
+        explanation: "記住黃金口訣：英文時間片語（last week）一定要放在句尾！"
+      },
+      {
+        id: "orig-wk-c02", category: "grammar", unit: "GF3-U11", origGroup: "WEEKLY",
+        source: "竹林週考 C.重組 #2 (P.16)", formulaRef: "公式六：There was 句型",
+        type: "unscramble", weakSpot: false,
+        promptZh: "【週考原題】依序點擊字卡重組正確句子：",
+        chips: ["There", "was", "a school", "in", "the town."],
+        answer: "There was a school in the town.",
+        speakText: "There was a school in the town.",
+        explanation: "句型順序：There was + 物品 (a school) + 地點 (in the town)."
+      },
+      {
+        id: "orig-wk-c03", category: "grammar", unit: "GF3-U11", origGroup: "WEEKLY",
+        source: "竹林週考 C.重組 #3 (P.16 ⚠️實戰易錯)", formulaRef: "防雷公式 6：時間放句尾",
+        type: "unscramble", weakSpot: true,
+        promptZh: "【週考原題 ⚠️易錯必看】依序點擊字卡重組正確句子：",
+        chips: ["We", "went", "to", "Canada", "last month."],
+        answer: "We went to Canada last month.",
+        speakText: "We went to Canada last month.",
+        explanation: "主詞 We + 動詞 went + 地點 to Canada + 時間放最後 last month."
+      },
+      {
+        id: "orig-wk-d01", category: "grammar", unit: "OW3-U3", origGroup: "WEEKLY",
+        source: "竹林週考 D.改錯 #1 (P.16)", formulaRef: "公式二：對比用 but",
+        type: "error", weakSpot: false,
+        promptZh: "【週考改錯原題】點選錯誤處並改成正確的字：",
+        segments: [
+          { id: "s1", text: "My mom takes the bus," },
+          { id: "s2", text: "and" },
+          { id: "s3", text: "my dad rides the scooter." }
+        ],
+        errorSegmentId: "s2",
+        fixOptions: ["but", "or", "so", "too"],
+        answerFix: "but",
+        speakText: "My mom takes the bus, but my dad rides the scooter.",
+        explanation: "媽媽搭公車、爸爸騎機車，兩人交通方式不同，對比要用 but。"
+      },
+      {
+        id: "orig-wk-d02", category: "grammar", unit: "OW3-U3", origGroup: "WEEKLY",
+        source: "竹林週考 D.改錯 #2 (P.16)", formulaRef: "公式一：ride scooter",
+        type: "error", weakSpot: false,
+        promptZh: "【週考改錯原題】點選錯誤處並改成正確的字：",
+        segments: [
+          { id: "s1", text: "Ben" },
+          { id: "s2", text: "takes" },
+          { id: "s3", text: "his scooter" },
+          { id: "s4", text: "to the park." }
+        ],
+        errorSegmentId: "s2",
+        fixOptions: ["rides", "ride", "drives", "walks"],
+        answerFix: "rides",
+        speakText: "Ben rides his scooter to the park.",
+        explanation: "騎滑板車要用 ride，主詞 Ben 是三單，所以改成 rides。"
+      },
+      {
+        id: "orig-wk-d03", category: "grammar", unit: "OW3-U3", origGroup: "WEEKLY",
+        source: "竹林週考 D.改錯 #3 (P.16)", formulaRef: "公式二：Be 動詞對稱簡答",
+        type: "error", weakSpot: true,
+        promptZh: "【週考改錯原題】點選錯誤處並改成正確的字：",
+        segments: [
+          { id: "s1", text: "They are happy," },
+          { id: "s2", text: "but" },
+          { id: "s3", text: "we" },
+          { id: "s4", text: "don't." }
+        ],
+        errorSegmentId: "s4",
+        fixOptions: ["aren't.", "isn't.", "doesn't.", "weren't."],
+        answerFix: "aren't.",
+        speakText: "They are happy, but we aren't.",
+        explanation: "前句動詞是 Be 動詞 are，後面簡答必須對應改成 aren't。"
+      },
+      {
+        id: "orig-wk-d04", category: "grammar", unit: "GF3-U9", origGroup: "WEEKLY",
+        source: "竹林週考 D.改錯 #6 (P.16)", formulaRef: "公式五：有 than 用比較級",
+        type: "error", weakSpot: false,
+        promptZh: "【週考改錯原題】點選錯誤處並改成正確的字：",
+        segments: [
+          { id: "s1", text: "A mouse is" },
+          { id: "s2", text: "small" },
+          { id: "s3", text: "than" },
+          { id: "s4", text: "a cat." }
+        ],
+        errorSegmentId: "s2",
+        fixOptions: ["smaller", "smallest", "the smaller", "more small"],
+        answerFix: "smaller",
+        speakText: "A mouse is smaller than a cat.",
+        explanation: "後面有 than，形容詞 small 要變成比較級 smaller。"
+      },
+      {
+        id: "orig-wk-d05", category: "grammar", unit: "GF3-U9", origGroup: "WEEKLY",
+        source: "竹林週考 D.改錯 #7–8 (P.16 ⚠️實戰易錯)", formulaRef: "防雷公式 2：看到 the + in our class 用最高級",
+        type: "error", weakSpot: true,
+        promptZh: "【週考改錯原題 ⚠️易錯必看】點選錯誤處並改成正確的字：",
+        segments: [
+          { id: "s1", text: "Kevin is" },
+          { id: "s2", text: "the" },
+          { id: "s3", text: "tall" },
+          { id: "s4", text: "boy in our class." }
+        ],
+        errorSegmentId: "s3",
+        fixOptions: ["tallest", "taller", "more tall", "most tall"],
+        answerFix: "tallest",
+        speakText: "Kevin is the tallest boy in our class.",
+        explanation: "前面有 the 且範圍是 in our class（全班裡），要改成最高級 tallest！"
+      },
+      {
+        id: "orig-wk-d06", category: "grammar", unit: "GF3-U9", origGroup: "WEEKLY",
+        source: "竹林週考 D.改錯 #9 (P.16 ⚠️實戰易錯)", formulaRef: "防雷公式 2：hot → hottest",
+        type: "error", weakSpot: true,
+        promptZh: "【週考改錯原題 ⚠️易錯必看】點選拼字錯誤處並修正：",
+        segments: [
+          { id: "s1", text: "August is" },
+          { id: "s2", text: "the" },
+          { id: "s3", text: "hotest" },
+          { id: "s4", text: "month of the year." }
+        ],
+        errorSegmentId: "s3",
+        fixOptions: ["hottest", "hotter", "hot", "more hot"],
+        answerFix: "hottest",
+        speakText: "August is the hottest month of the year.",
+        explanation: "hot 是「短母音 + 單子音」單字，變最高級時要重複字尾 t → hottest！"
+      },
+      {
+        id: "orig-wk-d07", category: "grammar", unit: "GF3-U11", origGroup: "WEEKLY",
+        source: "竹林週考 D.改錯 #10 (P.16)", formulaRef: "公式六：複數配 were",
+        type: "error", weakSpot: false,
+        promptZh: "【週考改錯原題】點選錯誤處並改成正確的字：",
+        segments: [
+          { id: "s1", text: "There" },
+          { id: "s2", text: "was" },
+          { id: "s3", text: "many trees" },
+          { id: "s4", text: "in the park." }
+        ],
+        errorSegmentId: "s2",
+        fixOptions: ["were", "are", "is", "had"],
+        answerFix: "were",
+        speakText: "There were many trees in the park.",
+        explanation: "many trees（很多樹）是複數，過去式 Be 動詞要改成 were。"
+      },
+      {
+        id: "orig-wk-d08", category: "grammar", unit: "GF3-U11", origGroup: "WEEKLY",
+        source: "竹林週考 D.改錯 #11 (P.16)", formulaRef: "公式六：過去時間配 Was",
+        type: "error", weakSpot: true,
+        promptZh: "【週考改錯原題】點選錯誤處並改成正確的字：",
+        segments: [
+          { id: "s1", text: "Is" },
+          { id: "s2", text: "there a bus stop" },
+          { id: "s3", text: "here" },
+          { id: "s4", text: "ten years ago?" }
+        ],
+        errorSegmentId: "s1",
+        fixOptions: ["Was", "Were", "Did", "Does"],
+        answerFix: "Was",
+        speakText: "Was there a bus stop here ten years ago?",
+        explanation: "句尾有 ten years ago（十年前）表示過去，單數 a bus stop 要改成過去式 Was。"
+      },
+      {
+        id: "orig-wk-e01", category: "grammar", unit: "GF3-U11", origGroup: "WEEKLY",
+        source: "竹林週考 E.完整回答 #1 (P.17)", formulaRef: "公式六：Were there 否定完整回答",
+        type: "choice", weakSpot: false,
+        promptZh: "【週考完整回答原題】選出最正確的否定完整回答：",
+        promptEn: "Q: Were there many people in the city?  A: ___",
+        options: [
+          "No, there weren't. There weren't many people in the city.",
+          "No, there wasn't. There wasn't many people in the city.",
+          "No, they weren't. They weren't many people in the city.",
+          "No, there aren't. There aren't many people in the city."
+        ],
+        answer: "No, there weren't. There weren't many people in the city.",
+        speakText: "No, there weren't. There weren't many people in the city.",
+        explanation: "用 Were there 問，簡答和詳答都要用 there weren't。"
+      },
+      {
+        id: "orig-wk-e02", category: "grammar", unit: "OW3-U3", origGroup: "WEEKLY",
+        source: "竹林週考 E.完整回答 #2–3 (P.17)", formulaRef: "公式一：Does 問句完整回答",
+        type: "choice", weakSpot: false,
+        promptZh: "【週考完整回答原題】假設他用走路的，選出最正確的回答：",
+        promptEn: "Q: Does your brother take the school bus to school?  A: ___",
+        options: [
+          "No, he doesn't. He walks.",
+          "No, he don't. He walks.",
+          "No, he doesn't. He walk.",
+          "No, he isn't. He walks."
+        ],
+        answer: "No, he doesn't. He walks.",
+        speakText: "No, he doesn't. He walks.",
+        explanation: "Does 問句否定簡答為 No, he doesn't.；主詞 He 是三單，walk 記得加 s 變 walks。"
+      }
+    ];
+
+    /* =========================================================================
        狀態管理與 localStorage 持久化（成績紀錄、錯題本、已做過題目紀錄）
        ========================================================================= */
     const STORAGE_KEYS = {
@@ -1920,6 +3320,9 @@
 
     let selectedMode = "mixed";
     let mistakeFilter = "pending";
+    let formulaFilter = "all";
+    let showAllOriginalAnswers = false;
+    let revealedOriginalIds = new Set();
     let currentQuiz = null; // { mode, modeLabel, questions, answers, currentIndex, startedAt, lastResult }
 
     function loadJSON(key, fallback) {
@@ -1981,9 +3384,14 @@
         vocab: "單字特訓",
         grammar: "文法特訓",
         weak: "弱點加強包",
-        mistakes: "錯題本重練"
+        mistakes: "錯題本重練",
+        original: "原卷文法實戰"
       };
       return map[mode] || "英文測驗";
+    }
+
+    function getAllQuestionById(id) {
+      return QUESTION_BANK.find(q => q.id === id) || ORIGINAL_GRAMMAR_BANK.find(q => q.id === id);
     }
 
     function getTypeLabel(type) {
@@ -2000,19 +3408,189 @@
        畫面切換與首頁渲染
        ========================================================================= */
     function switchView(viewName) {
-      ["home", "quiz", "result", "mistakes", "history"].forEach(v => {
+      ["home", "study", "quiz", "result", "mistakes", "history"].forEach(v => {
         document.getElementById("view-" + v).classList.toggle("hidden", v !== viewName);
       });
-      ["home", "mistakes", "history"].forEach(v => {
+      ["home", "study", "mistakes", "history"].forEach(v => {
         const btn = document.getElementById("nav-" + v);
         if (btn) btn.classList.toggle("active", v === viewName);
       });
 
       if (viewName === "home") renderHome();
+      if (viewName === "study") renderStudyView();
       if (viewName === "mistakes") renderMistakes();
       if (viewName === "history") renderHistory();
       updateMistakeBadge();
       window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function openStudyTab(subtab) {
+      switchView("study");
+      switchStudySubtab(subtab);
+    }
+
+    function switchStudySubtab(subtab) {
+      const isFormulas = subtab === "formulas";
+      document.getElementById("subtab-formulas").classList.toggle("active", isFormulas);
+      document.getElementById("subtab-original").classList.toggle("active", !isFormulas);
+      document.getElementById("study-panel-formulas").classList.toggle("hidden", !isFormulas);
+      document.getElementById("study-panel-original").classList.toggle("hidden", isFormulas);
+      if (isFormulas) {
+        renderFormulas();
+      } else {
+        renderOriginalQuestions();
+      }
+    }
+
+    function renderStudyView() {
+      document.getElementById("orig-total-count").textContent = ORIGINAL_GRAMMAR_BANK.length;
+      renderFormulas();
+      renderOriginalQuestions();
+    }
+
+    function setFormulaFilter(unit, btn) {
+      formulaFilter = unit;
+      document.querySelectorAll("#formula-unit-filters .pill").forEach(p => p.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+      renderFormulas();
+    }
+
+    function escapeForJs(str) {
+      return String(str || "").replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+    }
+
+    function renderFormulas() {
+      const list = GRAMMAR_FORMULAS.filter(f => formulaFilter === "all" || f.unit === formulaFilter);
+      const container = document.getElementById("formula-list");
+      container.innerHTML = list.map(f => {
+        const tableHtml = f.tableHeaders && f.tableRows ? `
+          <div style="overflow-x:auto;">
+            <table class="formula-table">
+              <thead><tr>${f.tableHeaders.map(h => `<th>${h}</th>`).join("")}</tr></thead>
+              <tbody>
+                ${f.tableRows.map(row => `<tr>${row.map(cell => `<td>${cell}</td>`).join("")}</tr>`).join("")}
+              </tbody>
+            </table>
+          </div>
+        ` : "";
+
+        const examplesHtml = (f.examples || []).map(ex => `
+          <div class="example-row">
+            <div>
+              <div class="example-en">${ex.en}</div>
+              <div class="example-zh">${ex.zh}</div>
+            </div>
+            <button class="speak-btn" style="margin-left:0;" onclick="speakEnglish('${escapeForJs(ex.en)}')">🔊 唸給我聽</button>
+          </div>
+        `).join("");
+
+        return `
+          <div class="formula-card ${f.isTrap ? "trap-card" : ""}">
+            <div class="formula-header">
+              <div>
+                <span class="tag ${f.isTrap ? "tag-weak" : "tag-grammar"}">${f.unitLabel}</span>
+                <h3 class="formula-title">${f.title}</h3>
+              </div>
+            </div>
+            <div class="chant-box">🎵 ${f.chant}</div>
+            <div class="formula-equation">
+              ${f.formulas.map(line => `<div>• ${line}</div>`).join("")}
+            </div>
+            ${tableHtml}
+            <div class="example-list">${examplesHtml}</div>
+            <div class="trap-alert"><strong>考前防雷提醒：</strong>${f.trap}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function getFilteredOriginalQuestions() {
+      const unitVal = document.getElementById("orig-unit-select").value;
+      return ORIGINAL_GRAMMAR_BANK.filter(q => unitVal === "all" || q.origGroup === unitVal);
+    }
+
+    function getOriginalCorrectDisplay(q) {
+      if (q.type === "error") {
+        const wrongSeg = q.segments.find(s => s.id === q.errorSegmentId);
+        return `將「${wrongSeg ? wrongSeg.text : "?"}」改為「${q.answerFix}」`;
+      }
+      return q.answer;
+    }
+
+    function toggleSingleOriginalAnswer(id) {
+      if (revealedOriginalIds.has(id)) {
+        revealedOriginalIds.delete(id);
+      } else {
+        revealedOriginalIds.add(id);
+      }
+      renderOriginalQuestions();
+    }
+
+    function toggleAllOriginalAnswers() {
+      showAllOriginalAnswers = !showAllOriginalAnswers;
+      revealedOriginalIds.clear();
+      const btn = document.getElementById("btn-toggle-orig-answers");
+      btn.textContent = showAllOriginalAnswers ? "🙈 全部隱藏答案（自我考）" : "👁️ 全部顯示答案";
+      renderOriginalQuestions();
+    }
+
+    function renderOriginalQuestions() {
+      const list = getFilteredOriginalQuestions();
+      const container = document.getElementById("orig-question-list");
+      if (list.length === 0) {
+        container.innerHTML = `<div class="empty-box">目前這個分類沒有原始考卷題目。</div>`;
+        return;
+      }
+
+      container.innerHTML = list.map((q, idx) => {
+        const isShown = showAllOriginalAnswers || revealedOriginalIds.has(q.id);
+        let previewExtra = "";
+        if (q.type === "choice" && q.options) {
+          previewExtra = `<div class="orig-options-preview">${q.options.map((opt, i) => `<span class="orig-opt-chip">${String.fromCharCode(65 + i)}. ${opt}</span>`).join("")}</div>`;
+        } else if (q.type === "error" && q.segments) {
+          previewExtra = `<div class="orig-options-preview">${q.segments.map(s => `<span class="orig-opt-chip">${s.text}</span>`).join("")}</div>`;
+        } else if (q.type === "unscramble" && q.chips) {
+          previewExtra = `<div class="orig-options-preview">${q.chips.map(c => `<span class="orig-opt-chip">${c}</span>`).join("")}</div>`;
+        }
+
+        const answerHtml = isShown ? `
+          <div class="orig-answer-box">
+            <div class="ans-line">✅ 正確答案：${getOriginalCorrectDisplay(q)}</div>
+            <div class="formula-ref">📐 對應教學公式：${q.formulaRef}</div>
+            <div>💡 <strong>老師解析：</strong>${q.explanation}</div>
+          </div>
+        ` : "";
+
+        return `
+          <div class="orig-card ${q.weakSpot ? "is-weak" : ""}">
+            <div class="review-head">
+              <div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
+                <span class="tag tag-source">${q.source}</span>
+                <span class="tag tag-unit">${q.unit}</span>
+                <span class="tag tag-type">${getTypeLabel(q.type)}</span>
+                ${q.weakSpot ? `<span class="tag tag-weak">🔥 週考易錯</span>` : ""}
+              </div>
+              <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                ${q.speakText ? `<button class="speak-btn" style="margin-left:0;" onclick="speakEnglish('${escapeForJs(q.speakText)}')">🔊 唸正確句</button>` : ""}
+                <button class="btn btn-outline btn-sm" onclick="toggleSingleOriginalAnswer('${q.id}')">${isShown ? "🙈 隱藏答案" : "👁️ 看答案與公式"}</button>
+              </div>
+            </div>
+            <div style="font-size:0.86rem; color:var(--muted); font-weight:700; margin-top:4px;">第 ${idx + 1} 題 ｜ ${q.promptZh}</div>
+            <div class="orig-q-en">${formatQuestionDisplay(q)}</div>
+            ${previewExtra}
+            ${answerHtml}
+          </div>
+        `;
+      }).join("");
+    }
+
+    function startOriginalGrammarQuiz() {
+      const pool = getFilteredOriginalQuestions();
+      if (pool.length === 0) {
+        alert("目前篩選的範圍沒有題目喔！");
+        return;
+      }
+      launchQuiz("original", shuffle(pool));
     }
 
     function updateMistakeBadge() {
@@ -2150,7 +3728,7 @@
     function startMistakeQuiz() {
       const mistakes = getMistakes();
       const pendingIds = Object.keys(mistakes).filter(id => !mistakes[id].mastered);
-      const pool = QUESTION_BANK.filter(q => pendingIds.includes(q.id));
+      const pool = pendingIds.map(getAllQuestionById).filter(Boolean);
       if (pool.length === 0) {
         alert("太棒了！目前沒有待訂正的錯題喔！");
         return;
@@ -2605,6 +4183,8 @@
     function restartSameMode() {
       if (currentQuiz && currentQuiz.mode === "mistakes") {
         startMistakeQuiz();
+      } else if (currentQuiz && currentQuiz.mode === "original") {
+        startOriginalGrammarQuiz();
       } else {
         startQuizFromHome();
       }
@@ -2629,7 +4209,7 @@
     function renderMistakes() {
       const mistakes = getMistakes();
       let entries = Object.values(mistakes)
-        .map(m => ({ ...m, q: QUESTION_BANK.find(q => q.id === m.id) }))
+        .map(m => ({ ...m, q: getAllQuestionById(m.id) }))
         .filter(m => m.q);
 
       const pendingCount = entries.filter(m => !m.mastered).length;
