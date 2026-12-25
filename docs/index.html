@@ -935,109 +935,172 @@
       box-shadow: 0 4px 12px rgba(79, 70, 229, 0.22);
     }
 
-    /* 教學公式卡片 */
-    .formula-card {
+    /* 教學公式進度條與精簡公式卡（小學生友善設計） */
+    .study-progress-card {
       background: #fff;
-      border: 1.5px solid var(--border);
+      border: 1.5px solid #e2e8f0;
       border-radius: 18px;
-      padding: 20px;
-      margin-bottom: 16px;
-      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.04);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
     }
 
-    .formula-card.trap-card {
-      border: 2px solid #fca5a5;
-      background: linear-gradient(180deg, #fff5f5 0%, #ffffff 36%);
-    }
-
-    .formula-header {
+    .study-progress-top {
       display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
+      align-items: center;
       gap: 10px;
       flex-wrap: wrap;
       margin-bottom: 12px;
     }
 
-    .formula-title {
-      margin: 4px 0 0;
-      font-size: 1.18rem;
-      font-weight: 900;
+    .study-progress-pill {
+      background: #eef6ff;
       color: #0f172a;
+      font-weight: 800;
+      font-size: 0.92rem;
+      padding: 7px 14px;
+      border-radius: 999px;
     }
 
-    .chant-box {
-      background: linear-gradient(135deg, #fef3c7, #ffedd5);
-      border-left: 5px solid #f59e0b;
-      border-radius: 12px;
-      padding: 10px 14px;
-      margin-bottom: 12px;
-      font-size: 0.96rem;
+    .study-reset-btn {
+      background: #fff;
+      border: 1.5px solid #e2e8f0;
+      color: #64748b;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .study-reset-btn:hover {
+      border-color: #cbd5e1;
+      color: #334155;
+      background: #f8fafc;
+    }
+
+    .study-progress-track {
+      height: 10px;
+      background: #e0f2fe;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .study-progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #38bdf8, #6366f1);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .formula-card {
+      background: #fff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 20px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+      transition: border-color 0.15s ease;
+    }
+
+    .formula-card.reviewed {
+      border-color: #86efac;
+      background: linear-gradient(180deg, #f7fef9 0%, #ffffff 40%);
+    }
+
+    .formula-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .formula-title {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: #0f172a;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .formula-done-badge {
+      font-size: 0.78rem;
       font-weight: 800;
-      color: #92400e;
+      background: #dcfce7;
+      color: #15803d;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .formula-toggle-btn {
+      border: 1.5px solid #cbd5e1;
+      background: #fff;
+      color: #334155;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 800;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: all 0.15s ease;
+    }
+
+    .formula-toggle-btn:hover {
+      background: #f1f5f9;
+      border-color: #94a3b8;
+    }
+
+    .formula-body {
+      margin-top: 14px;
     }
 
     .formula-equation {
-      background: #eef2ff;
-      border: 1.5px dashed #818cf8;
+      background: #f4f8fc;
       border-radius: 14px;
-      padding: 12px 16px;
-      margin-bottom: 12px;
+      padding: 14px 18px;
+      margin-bottom: 14px;
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: #1e293b;
+      line-height: 1.9;
+    }
+
+    .formula-chant {
       font-size: 1rem;
       font-weight: 800;
-      color: #312e81;
-      line-height: 1.85;
+      color: #1e293b;
+      margin: 0 0 12px;
+      line-height: 1.6;
     }
 
-    .formula-equation code {
-      background: #fff;
-      color: #4338ca;
-      padding: 2px 8px;
-      border-radius: 8px;
-      border: 1px solid #c7d2fe;
-      font-family: inherit;
-      font-weight: 900;
-    }
-
-    .formula-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-bottom: 12px;
-      font-size: 0.9rem;
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-    }
-
-    .formula-table th, .formula-table td {
-      padding: 8px 11px;
-      border: 1px solid var(--border);
-      text-align: left;
-    }
-
-    .formula-table th {
-      background: #f1f5f9;
-      color: #334155;
-      font-weight: 800;
+    .formula-sub-label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #64748b;
+      margin-bottom: 8px;
     }
 
     .example-list {
       display: flex;
       flex-direction: column;
       gap: 8px;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
 
     .example-row {
-      background: #f8fafc;
-      border: 1px solid var(--border);
+      background: #f4f8fc;
       border-radius: 12px;
-      padding: 10px 13px;
+      padding: 11px 16px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      flex-wrap: wrap;
     }
 
     .example-en {
@@ -1047,21 +1110,88 @@
     }
 
     .example-zh {
-      font-size: 0.86rem;
-      color: var(--muted);
+      font-size: 0.84rem;
+      color: #64748b;
       font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .example-speak-icon {
+      border: none;
+      background: transparent;
+      color: #0284c7;
+      font-size: 1.2rem;
+      cursor: pointer;
+      padding: 4px 8px;
+      border-radius: 8px;
+      flex-shrink: 0;
+      transition: background 0.15s ease;
+    }
+
+    .example-speak-icon:hover {
+      background: #e0f2fe;
     }
 
     .trap-alert {
-      background: #fff1f2;
-      border: 1.5px solid #fecdd3;
+      background: #fff1f0;
       border-radius: 12px;
-      padding: 11px 14px;
-      font-size: 0.92rem;
-      color: #881337;
+      padding: 12px 16px;
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: #1e293b;
+      margin-bottom: 14px;
+      line-height: 1.6;
     }
 
-    .trap-alert strong { color: #be123c; }
+    .trap-alert strong {
+      color: #dc2626;
+    }
+
+    .formula-footer {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .reviewed-check-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 999px;
+      background: #fff;
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: #334155;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .reviewed-check-label input {
+      width: 18px;
+      height: 18px;
+      accent-color: #16a34a;
+      cursor: pointer;
+    }
+
+    .formula-practice-btn {
+      flex: 1;
+      min-width: 180px;
+      border: none;
+      border-radius: 999px;
+      padding: 12px 20px;
+      font-size: 1rem;
+      font-weight: 800;
+      color: #fff;
+      background: linear-gradient(135deg, #7c3aed, #6d28d9);
+      cursor: pointer;
+      transition: filter 0.15s ease, transform 0.1s ease;
+    }
+
+    .formula-practice-btn:hover { filter: brightness(1.06); }
+    .formula-practice-btn:active { transform: translateY(1px); }
 
     /* 原卷文法題目卡片 */
     .orig-toolbar {
@@ -1405,15 +1535,18 @@
 
         <!-- 子分頁 A：教學公式 -->
         <div id="study-panel-formulas">
-          <div class="filter-bar" id="formula-unit-filters">
-            <button class="pill active" onclick="setFormulaFilter('all', this)">全部公式</button>
-            <button class="pill" onclick="setFormulaFilter('TRAP', this)">🔥 週考防雷 6 大公式</button>
-            <button class="pill" onclick="setFormulaFilter('OW3-U3', this)">OW3 U3 交通工具</button>
-            <button class="pill" onclick="setFormulaFilter('OW3-U4', this)">OW3 U4 五官感覺</button>
-            <button class="pill" onclick="setFormulaFilter('GF3-U9', this)">GF3 U9 比較級/最高級</button>
-            <button class="pill" onclick="setFormulaFilter('GF3-U11', this)">GF3 U11 was/were</button>
-            <button class="pill" onclick="setFormulaFilter('GF3-U12', this)">GF3 U12 had &amp; and/but</button>
+          <div class="study-progress-card">
+            <div class="study-progress-top">
+              <span class="study-progress-pill" id="formula-progress-text">已複習 0 / 10 張公式卡</span>
+              <button class="study-reset-btn" onclick="resetFormulaProgress()">重置複習進度</button>
+            </div>
+            <div class="study-progress-track">
+              <div class="study-progress-fill" id="formula-progress-fill" style="width:0%"></div>
+            </div>
           </div>
+
+          <h3 class="section-title" style="margin-bottom:4px;">教學公式卡</h3>
+          <p class="sub-desc" style="margin-bottom:14px;">點卡片展開口訣、例句和陷阱；看懂了就勾「已複習」，再按「練這個文法點」馬上練習！</p>
           <div id="formula-list"></div>
         </div>
 
@@ -2257,202 +2390,184 @@
        ========================================================================= */
     const GRAMMAR_FORMULAS = [
       {
-        id: "f-trap",
-        unit: "TRAP",
-        unitLabel: "🔥 週考必看防雷秘笈",
-        title: "考前必背！週考最容易扣分的 6 大防雷公式",
-        isTrap: true,
-        chant: "口訣：比較不加 the、最高 the 加 est；助動詞照妖鏡、時間放最後！",
+        id: "f-01",
+        unit: "OW3-U3",
+        title: "主詞決定動詞",
         formulas: [
-          "公式 1（比較級不加 the）：兩者比較用 <code>形容詞-er + than</code>，前面<strong>絕對不要加 the</strong>！（❌ the colder than → ✅ colder than）",
-          "公式 2（最高級要加 the）：看到 <code>in our class</code> / <code>in the world</code> / <code>of the year</code>，用 <code>the + 形容詞-est</code>，短母音字尾要重複（hot → <code>the hottest</code>）。",
-          "公式 3（助動詞照妖鏡）：<code>Do / Does / Don't / Doesn't / Did / Didn't</code> 後面的動詞一定要變回<strong>原形</strong>！（❌ Does Tom rides → ✅ Does Tom ride；❌ didn't had → ✅ didn't have）",
-          "公式 4（There is / are 問句）：問「有沒有…」用 <code>Is / Are / Was / Were there ...?</code>，<strong>不可用 Do / Does there</strong>！",
-          "公式 5（過去時間搭配）：「昨晚」固定說 <code>last night</code>（不是 this night）；「去年」說 <code>last year</code>。",
-          "公式 6（時間放句尾）：英文句子裡 <code>last week</code> / <code>last month</code> / <code>yesterday</code> / <code>every day</code> 要放在<strong>句子的最後面</strong>！"
+          "I / You / We / They / 複數 + 原形動詞（do / don't）",
+          "He / She / It / 單一個人 + 動詞加 s/es（does / doesn't + 原形）"
         ],
-        tableHeaders: ["常見扣分寫法 ❌", "正確黃金寫法 ✅", "記住這一句！"],
-        tableRows: [
-          ["Winter is the colder than fall.", "Winter is colder than fall.", "有 than 是比較級，不加 the"],
-          ["Does there a lot of parks?", "Are there a lot of parks?", "There 句型只能配 Be 動詞"],
-          ["Does Tom rides a bike?", "Does Tom ride a bike?", "Does 是照妖鏡，動詞回原形"],
-          ["We last month went to Canada.", "We went to Canada last month.", "時間片語放句尾！"],
-          ["He didn't had brown hair.", "He didn't have brown hair.", "didn't 後面配原形 have"],
-          ["July is the hotest month.", "July is the hottest month.", "hot 是 CVC，重複 t 變 hottest"]
-        ],
+        chant: "「他她它，加 s；does 出現，動詞脫 s」。先圈主詞，再決定動詞。",
         examples: [
-          { en: "Winter is colder than fall.", zh: "冬天比秋天冷。（比較級不加 the）" },
-          { en: "Does Tom ride a scooter to school?", zh: "湯姆騎滑板車上學嗎？（Does 後接原形 ride）" },
-          { en: "We went to Canada last month.", zh: "我們上個月去了加拿大。（時間放句尾）" }
+          { en: "My brother rides his bike.", zh: "我哥哥騎腳踏車。" },
+          { en: "Does Tom ride a scooter?", zh: "湯姆騎滑板車嗎？" },
+          { en: "My sister and I don't ride bikes to school.", zh: "我姊姊和我不騎腳踏車上學。" },
+          { en: "My friends go on vacation every summer.", zh: "我的朋友們每年夏天去度假。" }
         ],
-        trap: "考前檢查三步驟：① 看到 than 檢查有沒有多寫 the；② 看到 does / didn't 檢查後面動詞有沒有變回原形；③ 句子重組時先把時間放最後！"
+        trap: "Does Tom rides ✕ → Does Tom ride（does 出現，動詞回到原形）。",
+        practiceIds: ["orig-u3-ws2-04", "orig-u3-ws2-06", "orig-wk-b08", "orig-u3-ws4-01", "orig-wk-e02"]
       },
       {
-        id: "f-u3-1",
+        id: "f-02",
         unit: "OW3-U3",
-        unitLabel: "OW3 Unit 3",
-        title: "公式一：交通工具動詞搭配 ＋ 簡答 (do/does, too & don't/doesn't)",
-        chant: "口訣：跨坐騎乘用 ride，大眾交通用 take，方向盤開車用 drive，雙腳走路用 walk！",
+        title: "交通工具配哪個動詞",
         formulas: [
-          "問交通方式：<code>How + do / does + 主詞 + go / get to + 地點?</code>",
-          "肯定「我也是」：<code>主詞 + do / does, too.</code>（I / You / We / They 配 <code>do</code>；He / She / 單數人名 配 <code>does</code>）",
-          "否定「我不是」：<code>主詞 + don't / doesn't.</code> + 接著說真正的交通方式"
+          "騎：ride（bike / scooter / skateboard / motorcycle）",
+          "搭：take（bus / subway / train / ferry）｜開：drive（car）｜走：walk"
         ],
-        tableHeaders: ["動詞", "中文意思", "搭配的交通工具", "三單變化 (He/She)"],
-        tableRows: [
-          ["ride", "騎", "bike, scooter, skateboard, motorcycle", "rides"],
-          ["take", "搭、乘", "bus, school bus, subway, train, MRT, ferry", "takes"],
-          ["drive", "開（車）", "car, truck", "drives"],
-          ["walk", "走路", "walk to school / work（不加交通工具）", "walks"]
-        ],
+        chant: "「跨上去騎用 ride，搭車搭船用 take，握方向盤用 drive，雙腳用 walk」。",
         examples: [
-          { en: "A: I ride my scooter to school. B: I do, too.", zh: "A：我騎滑板車上學。 B：我也是。" },
-          { en: "A: My brother rides his bike to school. B: My brother does, too.", zh: "A：我哥哥騎腳踏車上學。 B：我哥哥也是。" },
-          { en: "A: My sister rides her skateboard to school. B: My sister doesn't. She walks.", zh: "A：我姊姊滑滑板上學。 B：我姊姊沒有，她用走的。" }
+          { en: "I ride my skateboard to the park.", zh: "我滑滑板去公園。" },
+          { en: "My mom drives her car to work.", zh: "我媽媽開車上班。" },
+          { en: "How do you get to school?", zh: "你怎麼去上學？" },
+          { en: "When I get home, I get off my bike and park it.", zh: "回到家時，我下車並把腳踏車停好。" }
         ],
-        trap: "⚠️ 注意兩大陷阱：① 不可說 take my bike / take my skateboard，一定要用 <strong>ride</strong>！② 「下車」是 <strong>get off</strong>（兩個 f），不是 get of！③ 「每天」放句尾要分開寫成 <strong>every day</strong>（兩個字）。"
+        trap: "take my bike ✕ → ride my bike；get of ✕ → get off（兩個 f）；everyday ✕ → every day。",
+        practiceIds: ["orig-u3-ws2-05", "orig-u3-ws2-07", "orig-u3-ws2-08", "orig-u3-ws2-09", "orig-u3-ws5-04", "orig-u3-ws5-05", "orig-wk-d02"]
       },
       {
-        id: "f-u3-2",
+        id: "f-03",
         unit: "OW3-U3",
-        unitLabel: "OW3 Unit 3",
-        title: "公式二：第三人稱單數動詞加 s/es ＋ 連接詞 and / but",
-        chant: "口訣：只有「他／她／它」一個人（三單），現在式動詞尾巴要穿 s 衣服；一樣用 and，相反用 but！",
+        title: "「我也是」與「我不是」簡答",
         formulas: [
-          "一般現在式三單：<code>He / She / My mom / John + 動詞-s / -es</code>（例：<code>rides, takes, drives, eats, likes, wants, plays, has</code>）",
-          "對比轉折句：<code>句子 1 , but + 句子 2.</code>（前後動作、交通工具或喜好<strong>不同</strong>時用 <code>but</code>）",
-          "相同並列句：<code>句子 1 , and + 句子 2, too.</code>（前後<strong>一樣</strong>時用 <code>and</code>）"
+          "一樣：I do, too. ／ He does, too.",
+          "不一樣：I don't. ／ He doesn't.（前句是 are 時，簡答用 aren't）"
         ],
-        tableHeaders: ["主詞類型", "主詞例子", "動詞變化", "否定助動詞"],
-        tableRows: [
-          ["非三單（我/你/複數）", "I, you, we, they, my friends, my sister and I", "原形動詞 (go, ride, have)", "don't + 原形"],
-          ["第三人稱單數（單一他/她/它）", "he, she, it, my mom, Lisa, Tomas", "動詞 + s/es (goes, rides, has)", "doesn't + 原形"]
-        ],
+        chant: "「一般動詞配 do / does；看到 Be 動詞（are），後面就配 aren't」。",
         examples: [
-          { en: "My mother takes a bus to work, but my father takes the subway.", zh: "我媽媽搭公車上班，但我爸爸搭捷運。" },
+          { en: "A: He rides his bike to school. B: I do, too.", zh: "A：他騎腳踏車上學。B：我也是。" },
+          { en: "A: My dad drives a car to work. B: My dad does, too.", zh: "A：我爸開車上班。B：我爸也是。" },
+          { en: "A: My mom cooks every day. B: My mom doesn't.", zh: "A：我媽每天煮飯。B：我媽沒有。" },
+          { en: "They are tired, but we aren't.", zh: "他們很累，但我們不累。" }
+        ],
+        trap: "They are happy, but we don't. ✕ → They are happy, but we aren't.（對稱 Be 動詞）。",
+        practiceIds: ["orig-u3-ws2-01", "orig-u3-ws2-02", "orig-u3-ws2-03", "orig-u3-ws5-01", "orig-u3-ws5-02", "orig-u3-ws5-03", "orig-wk-b01", "orig-wk-d03"]
+      },
+      {
+        id: "f-04",
+        unit: "OW3-U3",
+        title: "and 跟 but 怎麼選",
+        formulas: [
+          "相同／同方向 → 用 and（而且）",
+          "相反／不一樣 → 用 but（但是）"
+        ],
+        chant: "「兩個都好、一樣的用 and；一正一反、不一樣的用 but」。",
+        examples: [
+          { en: "My mom likes spaghetti, but my dad likes hamburgers.", zh: "我媽喜歡義大利麵，但我爸喜歡漢堡。" },
           { en: "John has a rabbit, but Jenny has a turtle.", zh: "約翰養兔子，但珍妮養烏龜。" },
-          { en: "They are tired, but we aren't.", zh: "他們很累，但我們不累。（前面用 are，後面簡答也要用 aren't！）" }
+          { en: "The boys were tired but happy.", zh: "男孩們很累但是很開心。" },
+          { en: "Lucy was clever and friendly.", zh: "露西聰明又友善。" }
         ],
-        trap: "⚠️ 陷阱提醒：「My sister and I」是<strong>兩個人（複數）</strong>，所以要用 <strong>don't</strong>，不能用 doesn't！而且前面句子用 Be 動詞（are），後面轉折簡答就要用 <strong>aren't</strong>，不能用 don't！"
+        trap: "Lucy was clever but friendly. ✕ → clever and friendly（聰明和友善都是優點，用 and）。",
+        practiceIds: ["orig-u3-ws3-01", "orig-u3-ws3-02", "orig-wk-d01", "orig-u12-02", "orig-u12-05"]
       },
       {
-        id: "f-u4-1",
+        id: "f-05",
         unit: "OW3-U4",
-        unitLabel: "OW3 Unit 4",
-        title: "公式三：五官感官動詞 (Sense Verbs) ＋ 形容詞",
-        chant: "口訣：看聽聞摸嚐，五官後面直接接形容詞，單數東西記得加 s！",
+        title: "五官感官動詞 + 形容詞",
         formulas: [
-          "肯定句：<code>主詞 + look(s) / sound(s) / smell(s) / feel(s) / taste(s) + 形容詞</code>",
-          "問感覺（單數）：<code>How does + 單數名詞 + smell / taste / feel / look / sound?</code> → <code>It + 感官動詞s + 形容詞.</code>",
-          "問感覺（複數）：<code>How do + 複數名詞 + feel / taste / look?</code> → <code>They + 感官動詞原形 + 形容詞.</code>"
+          "單數：How does + 東西 + taste / feel / smell? → It tastes / feels + 形容詞.",
+          "複數：How do + 東西們 + taste / feel? → They taste / feel + 形容詞."
         ],
-        tableHeaders: ["感官動詞", "對應五官與意思", "常見搭配形容詞"],
-        tableRows: [
-          ["look(s)", "👀 看起來", "beautiful, ugly, clean, big"],
-          ["sound(s)", "👂 聽起來", "loud, quiet, wonderful, terrible"],
-          ["smell(s)", "👃 聞起來", "great, good, bad, terrible"],
-          ["feel(s)", "✋ 摸起來", "soft, hard, smooth, rough, sticky"],
-          ["taste(s)", "👅 嚐起來", "delicious, sweet, sour, salty, spicy"]
-        ],
+        chant: "「看 look、聽 sound、聞 smell、摸 feel、嚐 taste；單數回答記得加 s」。",
         examples: [
           { en: "The pizza smells great.", zh: "披薩聞起來很棒。" },
-          { en: "How does the apple taste? It tastes delicious.", zh: "蘋果吃起來怎麼樣？它嚐起來很美味。" },
-          { en: "How do the rabbits feel? They feel soft.", zh: "兔子摸起來怎麼樣？牠們摸起來很柔軟。" }
+          { en: "The drum sounds loud.", zh: "鼓聽起來很大聲。" },
+          { en: "How does the apple taste? It tastes delicious.", zh: "蘋果吃起來怎樣？它很美味。" },
+          { en: "How do the rabbits feel? They feel soft.", zh: "兔子摸起來怎樣？牠們很柔軟。" }
         ],
-        trap: "⚠️ 看到 <strong>How does the apple taste?</strong>，問句裡有 does 所以 taste 是原形；但回答 <strong>It tastes delicious.</strong> 沒有 does，所以單數 It 後面的 taste 要加 <strong>s</strong>！"
+        trap: "How does the apple tastes? ✕ → taste（does 出現回原形）；It taste delicious. ✕ → It tastes。",
+        practiceIds: ["orig-u4-01", "orig-u4-02", "orig-u4-03"]
       },
       {
-        id: "f-u4-2",
-        unit: "OW3-U4",
-        unitLabel: "OW3 Unit 4",
-        title: "公式四：Be 動詞現在式 (is / are) vs. 過去式 (was / were)",
-        chant: "口訣：現在 is 變過去 was，現在 are 變過去 were；單數不可數用 was，複數兩個以上用 were！",
-        formulas: [
-          "問「現在」怎麼樣：<code>How is + 單數/不可數?</code> → <code>It is + 形容詞.</code> ／ <code>How are + 複數?</code> → <code>They are + 形容詞.</code>",
-          "問「過去」怎麼樣：<code>How was + 單數/不可數?</code> → <code>It was + 形容詞.</code> ／ <code>How were + 複數?</code> → <code>They were + 形容詞.</code>"
-        ],
-        tableHeaders: ["主詞", "現在式 (Now)", "過去式 (Yesterday / Last...)"],
-        tableRows: [
-          ["I / He / She / It / 單數 / 不可數 (bread, soup)", "am / is", "was (否定 wasn't)"],
-          ["You / We / They / 複數 (grapes, apples)", "are", "were (否定 weren't)"]
-        ],
-        examples: [
-          { en: "How is the bread? It is good.", zh: "麵包（現在）怎麼樣？它很好吃。" },
-          { en: "How was the bread? It was good.", zh: "麵包（那時候）怎麼樣？它很好吃。" },
-          { en: "How were the grapes? They were sweet.", zh: "葡萄（那時候）怎麼樣？它們很甜。" }
-        ],
-        trap: "⚠️ bread（麵包）是不可數名詞，永遠當<strong>單數</strong>看，配 is / was；grapes（葡萄加了 s）是<strong>複數</strong>，配 are / were！"
-      },
-      {
-        id: "f-u9-1",
-        unit: "GF3-U9",
-        unitLabel: "GF3 Unit 9",
-        title: "公式五：形容詞比較級 (-er than) 與最高級 (the -est)",
-        chant: "口訣：兩個比用 -er 配 than（不加 the），三個以上用 the 加 -est！",
-        formulas: [
-          "比較級（兩者比）：<code>A + be + 形容詞-er + than + B.</code>（看到 <code>than</code> 或 <code>..., A or B?</code> 就用比較級）",
-          "最高級（三者以上/範圍內）：<code>主詞 + be + the + 形容詞-est + (in ... / of ...).</code>（看到 <code>the</code>、<code>in the world</code>、<code>in our class</code>、<code>in the shop</code>、<code>of the year</code> 就用最高級）"
-        ],
-        tableHeaders: ["拼字規則", "變化方法", "原級 → 比較級 → 最高級"],
-        tableRows: [
-          ["1. 一般單音節字", "直接加 -er / -est", "tall → taller → tallest；fast → faster → fastest"],
-          ["2. 字尾是 e", "直接加 -r / -st", "wide → wider → widest；large → larger → largest"],
-          ["3. 子音 + y 結尾", "去 y 加 -ier / -iest", "heavy → heavier → heaviest；happy → happier → happiest"],
-          ["4. 短母音+單子音 (CVC)", "重複字尾再加 -er / -est", "big → bigger → biggest；hot → hotter → hottest"]
-        ],
-        examples: [
-          { en: "A car is bigger than a bike.", zh: "汽車比腳踏車大。" },
-          { en: "Which animal is bigger, an elephant or a horse?", zh: "大象和馬哪一隻動物比較大？（兩者選一用比較級）" },
-          { en: "July is the hottest month of the year.", zh: "七月是一年當中最熱的月份。（最高級 + 重複 t）" }
-        ],
-        trap: "⚠️ 最常扣分處：① 比較級前面<strong>絕對不要加 the</strong>！② <strong>hot → hottest</strong>、<strong>big → biggest</strong> 一定要重複最後一個字母！"
-      },
-      {
-        id: "f-u11-1",
+        id: "f-06",
         unit: "GF3-U11",
-        unitLabel: "GF3 Unit 11",
-        title: "公式六：過去式 There was / There were（以前有／沒有）",
-        chant: "口訣：以前有一個用 was a，以前有很多用 were；否定複數沒有任何用 weren't any！",
+        title: "過去式 Be 動詞 (was / were)",
         formulas: [
-          "過去單數（一個）：肯定 <code>There was a + 單數名詞</code> ／ 否定 <code>There wasn't a + 單數名詞</code>",
-          "過去複數（兩個以上）：肯定 <code>There were + 數量/some + 複數名詞</code> ／ 否定 <code>There weren't any + 複數名詞</code>",
-          "過去疑問與簡答：<code>Was there a ...?</code> → <code>Yes, there was. / No, there wasn't.</code>；<code>Were there any ...?</code> → <code>Yes, there were. / No, there weren't.</code>"
+          "單數 / 不可數（I / He / She / It / bread）→ was / wasn't",
+          "複數（You / We / They / grapes / Bob and Andy）→ were / weren't"
         ],
-        tableHeaders: ["過去時間關鍵字", "中文意思", "看到它們就要用過去式 was / were！"],
-        tableRows: [
-          ["yesterday / yesterday morning / yesterday evening", "昨天 / 昨天早上 / 昨天傍晚", "例：It was sunny yesterday morning."],
-          ["last night / last week / last month / last year", "昨晚 / 上週 / 上個月 / 去年", "例：There were three parks last year."],
-          ["in 1958 / in 1990 / in 2008 / fifty years ago", "在 1958 年 / 五十年前", "例：In 1958, there wasn't a cinema."]
-        ],
+        chant: "「以前一個用 was，以前兩個以上用 were；昨晚固定叫 last night」。",
         examples: [
-          { en: "In 1958, there were three big parks.", zh: "在 1958 年，有三座大公園。" },
-          { en: "There weren't any trams in 2008.", zh: "在 2008 年，沒有任何路面電車。" },
-          { en: "Was there a library in the town? Yes, there was.", zh: "鎮上以前有圖書館嗎？是的，有。" }
+          { en: "How was the bread? It was good.", zh: "麵包（那時）好吃嗎？它很好吃。" },
+          { en: "How were the grapes? They were sweet.", zh: "葡萄（那時）甜嗎？它們很甜。" },
+          { en: "Bob and Andy were at school yesterday.", zh: "鮑伯和安迪昨天在學校。" },
+          { en: "I couldn't sleep well last night.", zh: "我昨晚睡不好。" }
         ],
-        trap: "⚠️ 看到否定句 <strong>weren't</strong> 後面常搭配 <strong>any</strong>（任何），不是 some！看到 <strong>Bob and Andy</strong> 是兩個人（複數），要用 <strong>were</strong>。"
+        trap: "They was happy ✕ → They were happy；this night ✕ → last night（昨晚）。",
+        practiceIds: ["orig-u4-04", "orig-u11-05", "orig-u11-07", "orig-u12-03", "orig-wk-b06"]
       },
       {
-        id: "f-u12-1",
-        unit: "GF3-U12",
-        unitLabel: "GF3 Unit 12",
-        title: "公式七：過去式 had / didn't have（以前有／沒有）＋ 形容詞 and / but",
-        chant: "口訣：以前「有」用 had，以前「沒有」用 didn't have（打回原形）；同方向用 and，反方向用 but！",
+        id: "f-07",
+        unit: "GF3-U11",
+        title: "以前有／沒有 (There was / There were)",
         formulas: [
-          "過去「擁有」：<code>主詞 + had + 名詞</code>（所有人稱都用 <code>had</code>！）",
-          "過去「沒有」：<code>主詞 + didn't have + 名詞</code>（注意：<code>didn't</code> 後面<strong>只能接原形 have</strong>，絕不可寫 had！）",
-          "形容詞連接：兩個同類（都好或都壞）用 <code>and</code>；一正一反（轉折）用 <code>but</code>"
+          "單數：There was a ... ／ There wasn't a ...（問句：Was there ...?）",
+          "複數：There were ... ／ There weren't any ...（問句：Are / Were there ...?）"
         ],
-        tableHeaders: ["連接詞", "使用時機", "GF3 Unit 12 課本經典搭配"],
-        tableRows: [
-          ["and（而且）", "前後語氣一致（兩個優點或同方向）", "kind and friendly（親切又友善）、clever and friendly（聰明又友善）"],
-          ["but（但是）", "前後語氣相反（轉折）", "tired but happy（累但開心）、pretty but shy（漂亮但害羞）、handsome but mean（帥但刻薄）"]
-        ],
+        chant: "「There 句型只找 Be 動詞當好朋友，絕不找 Do / Does；否定複數配 any」。",
         examples: [
-          { en: "My grandma had long hair when she was young.", zh: "我奶奶年輕時留長頭髮。" },
-          { en: "Bob didn't have brown hair.", zh: "鮑伯以前沒有棕色頭髮。（didn't + 原形 have）" },
-          { en: "The boys were tired but happy.", zh: "男孩們很累但是很開心。" }
+          { en: "In 1958, there were three big parks.", zh: "1958 年時，有三座大公園。" },
+          { en: "There weren't any trams in 2008.", zh: "2008 年沒有任何路面電車。" },
+          { en: "Are there a lot of parks in the city?", zh: "城市裡有很多公園嗎？" },
+          { en: "Was there a library? Yes, there was.", zh: "以前有圖書館嗎？是的，有。" }
         ],
-        trap: "⚠️ 必考改錯題：❌ He didn't had a car. → ✅ He didn't <strong>have</strong> a car.（看到 didn't，had 要立刻變回原形 have！）"
+        trap: "Does there a lot of parks? ✕ → Are there a lot of parks?（There 問句用 Be 動詞）。",
+        practiceIds: ["orig-u11-01", "orig-u11-02", "orig-u11-03", "orig-u11-04", "orig-u11-06", "orig-wk-b04", "orig-wk-b05", "orig-wk-b07", "orig-wk-c02", "orig-wk-d07", "orig-wk-d08", "orig-wk-e01"]
+      },
+      {
+        id: "f-08",
+        unit: "GF3-U9",
+        title: "兩者比較 (-er + than)",
+        formulas: [
+          "A + be + 形容詞-er + than + B（絕對不加 the）",
+          "拼字變化：wide → wider｜heavy → heavier（去 y 加 ier）｜big → bigger（重複字尾）"
+        ],
+        chant: "「看到 than 或 A or B 兩個比，直接加 -er，前面不要加 the」。",
+        examples: [
+          { en: "Winter is colder than fall.", zh: "冬天比秋天冷。" },
+          { en: "A car is bigger than a bike.", zh: "汽車比腳踏車大。" },
+          { en: "An elephant is heavier than a dog.", zh: "大象比狗重。" },
+          { en: "Which animal is bigger, an elephant or a horse?", zh: "大象和馬哪個比較大？" }
+        ],
+        trap: "the colder than ✕ → colder than（比較級前面絕對不加 the）。",
+        practiceIds: ["orig-u9-01", "orig-u9-03", "orig-u9-04", "orig-u9-06", "orig-u9-08", "orig-wk-b02", "orig-wk-d04"]
+      },
+      {
+        id: "f-09",
+        unit: "GF3-U9",
+        title: "最高級最厲害 (the + -est)",
+        formulas: [
+          "主詞 + be + the + 形容詞-est +（in our class / in the world / of the year）",
+          "短母音重複字尾：hot → the hottest｜big → the biggest"
+        ],
+        chant: "「三個以上或有範圍（in... / of...），一定要戴上 the 帽子再加 -est」。",
+        examples: [
+          { en: "The blue whale is the largest animal in the world.", zh: "藍鯨是世界上最大的動物。" },
+          { en: "Kevin is the tallest boy in our class.", zh: "凱文是我們班最高的男生。" },
+          { en: "July is the hottest month of the year.", zh: "七月是一年中最熱的月份。" },
+          { en: "The cake is the cheapest in the shop.", zh: "這蛋糕是店裡最便宜的。" }
+        ],
+        trap: "the hotest ✕ → the hottest（重複 t）；the tall boy in our class ✕ → the tallest boy。",
+        practiceIds: ["orig-u9-02", "orig-u9-05", "orig-u9-07", "orig-u9-09", "orig-wk-b03", "orig-wk-d05", "orig-wk-d06"]
+      },
+      {
+        id: "f-10",
+        unit: "GF3-U12",
+        title: "過去擁有 (had / didn't have) 與時間放句尾",
+        formulas: [
+          "以前有：主詞 + had + 東西 ／ 以前沒有：主詞 + didn't have + 東西",
+          "時間放最後：主詞 + 動詞 + 地點 + 時間（yesterday / last week / last month）"
+        ],
+        chant: "「didn't 出現，had 要變回原形 have；英文時間永遠乖乖排句尾」。",
+        examples: [
+          { en: "Bob didn't have brown hair.", zh: "鮑伯以前沒有棕色頭髮。" },
+          { en: "Grandpa didn't have a computer when he was a boy.", zh: "爺爺小時候沒有電腦。" },
+          { en: "My friend and I went swimming last week.", zh: "我和朋友上週去游泳。" },
+          { en: "We went to Canada last month.", zh: "我們上個月去了加拿大。" }
+        ],
+        trap: "He didn't had a bike ✕ → didn't have；We last month went to Canada ✕ → went to Canada last month。",
+        practiceIds: ["orig-u12-01", "orig-u12-04", "orig-u12-06", "orig-wk-c01", "orig-wk-c03"]
       }
     ];
 
@@ -3315,12 +3430,13 @@
     const STORAGE_KEYS = {
       HISTORY: "g3_eng_review_history_v1",
       MISTAKES: "g3_eng_review_mistakes_v1",
-      SEEN: "g3_eng_review_seen_v1"
+      SEEN: "g3_eng_review_seen_v1",
+      FORMULAS_DONE: "g3_eng_review_formulas_v1"
     };
 
     let selectedMode = "mixed";
     let mistakeFilter = "pending";
-    let formulaFilter = "all";
+    let expandedFormulaIds = new Set(["f-01"]);
     let showAllOriginalAnswers = false;
     let revealedOriginalIds = new Set();
     let currentQuiz = null; // { mode, modeLabel, questions, answers, currentIndex, startedAt, lastResult }
@@ -3345,6 +3461,7 @@
     function getHistory() { return loadJSON(STORAGE_KEYS.HISTORY, []); }
     function getMistakes() { return loadJSON(STORAGE_KEYS.MISTAKES, {}); }
     function getSeenIds() { return loadJSON(STORAGE_KEYS.SEEN, []); }
+    function getReviewedFormulaIds() { return loadJSON(STORAGE_KEYS.FORMULAS_DONE, []); }
 
     /* =========================================================================
        工具函式：洗牌、文字正規化、英文語音朗讀
@@ -3385,7 +3502,8 @@
         grammar: "文法特訓",
         weak: "弱點加強包",
         mistakes: "錯題本重練",
-        original: "原卷文法實戰"
+        original: "原卷文法實戰",
+        formula: "單點文法特訓"
       };
       return map[mode] || "英文測驗";
     }
@@ -3448,57 +3566,106 @@
       renderOriginalQuestions();
     }
 
-    function setFormulaFilter(unit, btn) {
-      formulaFilter = unit;
-      document.querySelectorAll("#formula-unit-filters .pill").forEach(p => p.classList.remove("active"));
-      if (btn) btn.classList.add("active");
-      renderFormulas();
-    }
-
     function escapeForJs(str) {
       return String(str || "").replace(/\\/g, "\\\\").replace(/'/g, "\\'");
     }
 
+    function toggleFormulaCard(id) {
+      if (expandedFormulaIds.has(id)) {
+        expandedFormulaIds.delete(id);
+      } else {
+        expandedFormulaIds.add(id);
+      }
+      renderFormulas();
+    }
+
+    function toggleFormulaReviewed(id) {
+      const done = new Set(getReviewedFormulaIds());
+      if (done.has(id)) {
+        done.delete(id);
+      } else {
+        done.add(id);
+      }
+      saveJSON(STORAGE_KEYS.FORMULAS_DONE, [...done]);
+      renderFormulas();
+    }
+
+    function resetFormulaProgress() {
+      if (confirm("要重置公式卡的複習進度嗎？")) {
+        saveJSON(STORAGE_KEYS.FORMULAS_DONE, []);
+        renderFormulas();
+      }
+    }
+
+    function practiceFormulaPoint(formulaId) {
+      const f = GRAMMAR_FORMULAS.find(item => item.id === formulaId);
+      if (!f) return;
+      // 優先抓該公式對應的原卷題目 + 該單元的變化文法題
+      const origMatches = (f.practiceIds || [])
+        .map(id => getAllQuestionById(id))
+        .filter(Boolean);
+      const unitExtras = QUESTION_BANK.filter(q => q.category === "grammar" && q.unit === f.unit && !origMatches.some(m => m.id === q.id));
+      const pool = [...origMatches, ...shuffle(unitExtras)].slice(0, 10);
+      if (pool.length === 0) {
+        alert("這個文法點目前沒有對應題目。");
+        return;
+      }
+      launchQuiz("formula", shuffle(pool));
+      currentQuiz.modeLabel = `文法點練習：${f.title}`;
+      renderQuizHeader();
+    }
+
     function renderFormulas() {
-      const list = GRAMMAR_FORMULAS.filter(f => formulaFilter === "all" || f.unit === formulaFilter);
+      const doneSet = new Set(getReviewedFormulaIds());
+      const total = GRAMMAR_FORMULAS.length;
+      const doneCount = GRAMMAR_FORMULAS.filter(f => doneSet.has(f.id)).length;
+      const pct = total ? Math.round((doneCount / total) * 100) : 0;
+
+      document.getElementById("formula-progress-text").textContent = `已複習 ${doneCount} / ${total} 張公式卡`;
+      document.getElementById("formula-progress-fill").style.width = `${pct}%`;
+
       const container = document.getElementById("formula-list");
-      container.innerHTML = list.map(f => {
-        const tableHtml = f.tableHeaders && f.tableRows ? `
-          <div style="overflow-x:auto;">
-            <table class="formula-table">
-              <thead><tr>${f.tableHeaders.map(h => `<th>${h}</th>`).join("")}</tr></thead>
-              <tbody>
-                ${f.tableRows.map(row => `<tr>${row.map(cell => `<td>${cell}</td>`).join("")}</tr>`).join("")}
-              </tbody>
-            </table>
-          </div>
-        ` : "";
+      container.innerHTML = GRAMMAR_FORMULAS.map((f, idx) => {
+        const isOpen = expandedFormulaIds.has(f.id);
+        const isDone = doneSet.has(f.id);
 
         const examplesHtml = (f.examples || []).map(ex => `
           <div class="example-row">
             <div>
               <div class="example-en">${ex.en}</div>
-              <div class="example-zh">${ex.zh}</div>
+              ${ex.zh ? `<div class="example-zh">${ex.zh}</div>` : ""}
             </div>
-            <button class="speak-btn" style="margin-left:0;" onclick="speakEnglish('${escapeForJs(ex.en)}')">🔊 唸給我聽</button>
+            <button class="example-speak-icon" title="唸出來" onclick="event.stopPropagation(); speakEnglish('${escapeForJs(ex.en)}')">🔊</button>
           </div>
         `).join("");
 
         return `
-          <div class="formula-card ${f.isTrap ? "trap-card" : ""}">
-            <div class="formula-header">
-              <div>
-                <span class="tag ${f.isTrap ? "tag-weak" : "tag-grammar"}">${f.unitLabel}</span>
-                <h3 class="formula-title">${f.title}</h3>
+          <div class="formula-card ${isDone ? "reviewed" : ""}">
+            <div class="formula-header" onclick="toggleFormulaCard('${f.id}')">
+              <h4 class="formula-title">
+                <span>${idx + 1}. ${f.title}</span>
+                ${isDone ? `<span class="formula-done-badge">✓ 已複習</span>` : ""}
+              </h4>
+              <button class="formula-toggle-btn" type="button" onclick="event.stopPropagation(); toggleFormulaCard('${f.id}')">${isOpen ? "收起" : "展開"}</button>
+            </div>
+            ${isOpen ? `
+              <div class="formula-body">
+                <div class="formula-equation">
+                  ${f.formulas.map(line => `<div>${line}</div>`).join("")}
+                </div>
+                <p class="formula-chant">口訣：${f.chant}</p>
+                <div class="formula-sub-label">例句</div>
+                <div class="example-list">${examplesHtml}</div>
+                <div class="trap-alert"><strong>常見陷阱：</strong>${f.trap}</div>
+                <div class="formula-footer">
+                  <label class="reviewed-check-label">
+                    <input type="checkbox" ${isDone ? "checked" : ""} onchange="toggleFormulaReviewed('${f.id}')" />
+                    已複習
+                  </label>
+                  <button class="formula-practice-btn" type="button" onclick="practiceFormulaPoint('${f.id}')">練這個文法點</button>
+                </div>
               </div>
-            </div>
-            <div class="chant-box">🎵 ${f.chant}</div>
-            <div class="formula-equation">
-              ${f.formulas.map(line => `<div>• ${line}</div>`).join("")}
-            </div>
-            ${tableHtml}
-            <div class="example-list">${examplesHtml}</div>
-            <div class="trap-alert"><strong>考前防雷提醒：</strong>${f.trap}</div>
+            ` : ""}
           </div>
         `;
       }).join("");
